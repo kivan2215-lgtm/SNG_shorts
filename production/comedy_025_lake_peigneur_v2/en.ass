@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,DejaVu Sans,66,&H00FFFFFF,&H00FFFFFF,&H00101518,&H00101518,-1,0,0,0,100,100,0,0,1,5,1,2,85,125,325,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.44,Main,,0,0,0,,{\fs66}Where's the fucking {\c&H006DDCFF&}lake{\r}?
+Dialogue: 0,0:00:01.44,0:00:02.08,Main,,0,0,0,,{\fs66}You can't ring
+Dialogue: 0,0:00:02.08,0:00:03.08,Main,,0,0,0,,{\fs66}the bastard and listen
+Dialogue: 0,0:00:03.08,0:00:04.18,Main,,0,0,0,,{\fs66}under the couch.
+Dialogue: 0,0:00:04.18,0:00:05.66,Main,,0,0,0,,{\fs66}Louisiana actually had
+Dialogue: 0,0:00:05.66,0:00:06.46,Main,,0,0,0,,{\fs66}this problem.
+Dialogue: 0,0:00:06.62,0:00:07.90,Main,,0,0,0,,{\fs66}Nineteen eighty.
+Dialogue: 0,0:00:07.90,0:00:09.02,Main,,0,0,0,,{\fs66}Oil rig up top,
+Dialogue: 0,0:00:09.02,0:00:10.62,Main,,0,0,0,,{\fs66}working salt {\c&H006DDCFF&}mine{\r} underneath.
+Dialogue: 0,0:00:10.62,0:00:11.54,Main,,0,0,0,,{\fs66}That cross section
+Dialogue: 0,0:00:11.54,0:00:12.12,Main,,0,0,0,,{\fs66}really needs
+Dialogue: 0,0:00:12.12,0:00:13.12,Main,,0,0,0,,{\fs66}a third label.
+Dialogue: 0,0:00:13.12,0:00:14.22,Main,,0,0,0,,{\fs66}Oh, shit.
+Dialogue: 0,0:00:14.37,0:00:15.42,Main,,0,0,0,,{\fs66}Lake water got in
+Dialogue: 0,0:00:15.42,0:00:16.71,Main,,0,0,0,,{\fs66}and dissolved the salt.
+Dialogue: 0,0:00:16.71,0:00:17.42,Main,,0,0,0,,{\fs66}The hole grew
+Dialogue: 0,0:00:17.42,0:00:18.69,Main,,0,0,0,,{\fs66}as the {\c&H006DDCFF&}lake{\r} drained.
+Dialogue: 0,0:00:18.69,0:00:20.27,Main,,0,0,0,,{\fs66}A self-widening asshole.
+Dialogue: 0,0:00:20.27,0:00:21.17,Main,,0,0,0,,{\fs66}Terrible feature
+Dialogue: 0,0:00:21.17,0:00:22.05,Main,,0,0,0,,{\fs66}in a {\c&H006DDCFF&}lake{\r}.
+Dialogue: 0,0:00:22.05,0:00:22.99,Main,,0,0,0,,{\fs66}Five fucking stars
+Dialogue: 0,0:00:22.99,0:00:24.62,Main,,0,0,0,,{\fs66}on a very different website.
+Dialogue: 0,0:00:24.74,0:00:25.64,Main,,0,0,0,,{\fs66}Down the whirlpool
+Dialogue: 0,0:00:25.64,0:00:26.56,Main,,0,0,0,,{\fs66}went the rig,
+Dialogue: 0,0:00:26.56,0:00:27.30,Main,,0,0,0,,{\fs66}a tugboat,
+Dialogue: 0,0:00:27.30,0:00:28.49,Main,,0,0,0,,{\fs66}and eleven {\c&H006DDCFF&}barges{\r}.
+Dialogue: 0,0:00:28.49,0:00:29.80,Main,,0,0,0,,{\fs66}Jesus Christ,
+Dialogue: 0,0:00:29.80,0:00:30.33,Main,,0,0,0,,{\fs66}that's a fucking
+Dialogue: 0,0:00:30.33,0:00:31.14,Main,,0,0,0,,{\fs66}group booking.
+Dialogue: 0,0:00:31.26,0:00:33.12,Main,,0,0,0,,{\fs66}Every {\c&H006DDCFF&}mine{\r}r got out {\c&H006DDCFF&}alive{\r}.
+Dialogue: 0,0:00:33.12,0:00:34.07,Main,,0,0,0,,{\fs66}Thank fuck.
+Dialogue: 0,0:00:34.07,0:00:35.04,Main,,0,0,0,,{\fs66}Imagine the next
+Dialogue: 0,0:00:35.04,0:00:36.09,Main,,0,0,0,,{\fs66}safety drill.
+Dialogue: 0,0:00:36.09,0:00:37.43,Main,,0,0,0,,{\fs66}In case of flooding,
+Dialogue: 0,0:00:37.43,0:00:38.38,Main,,0,0,0,,{\fs66}duck the tugboats.
+Dialogue: 0,0:00:38.50,0:00:40.20,Main,,0,0,0,,{\fs66}The canal ran {\c&H006DDCFF&}backwards{\r},
+Dialogue: 0,0:00:40.20,0:00:42.05,Main,,0,0,0,,{\fs66}creating a temporary {\c&H006DDCFF&}waterfall{\r}.
+Dialogue: 0,0:00:42.05,0:00:43.18,Main,,0,0,0,,{\fs66}Even the fucking water
+Dialogue: 0,0:00:43.18,0:00:43.96,Main,,0,0,0,,{\fs66}was backing away
+Dialogue: 0,0:00:43.96,0:00:44.80,Main,,0,0,0,,{\fs66}from the job site
+Dialogue: 0,0:00:44.80,0:00:46.22,Main,,0,0,0,,{\fs66}without making eye contact.
+Dialogue: 0,0:00:46.34,0:00:47.32,Main,,0,0,0,,{\fs66}Then nine {\c&H006DDCFF&}barges{\r}
+Dialogue: 0,0:00:47.32,0:00:48.33,Main,,0,0,0,,{\fs66}popped back up.
+Dialogue: 0,0:00:48.33,0:00:49.42,Main,,0,0,0,,{\fs66}All that drilling,
+Dialogue: 0,0:00:49.42,0:00:49.92,Main,,0,0,0,,{\fs66}and what did
+Dialogue: 0,0:00:49.92,0:00:51.36,Main,,0,0,0,,{\fs66}they hit in Louisiana?
+Dialogue: 0,0:00:51.36,0:00:52.12,Main,,0,0,0,,{\fs66}A rich seam
+Dialogue: 0,0:00:52.12,0:00:53.76,Main,,0,0,0,,{\fs66}of secondhand fucking boats.

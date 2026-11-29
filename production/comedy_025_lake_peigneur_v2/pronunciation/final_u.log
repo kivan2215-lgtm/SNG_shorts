@@ -1,0 +1,5 @@
+{'phrase': 'туда же', 'start': 39.082, 'end': 39.603}
+{'phrase': 'с удочкой', 'start': 76.424, 'end': 77.29}
+before/after length 290573 290573 samples 24000 edit 76312 91724
+{'block': 6, 'word': 'удочкой.', 'index': 8, 'silence_trim_ms': 0, 'before_db_st': [-1.79, 2.33], 'after_db_st': [1.81, 2.81], 'guide_db_st': [0.2, 2.98], 'duration_ratio_before_after_guide': [1.0, 1.21, 1.13], 'duration_scale': 1.389, 'relative_gain_db': 2.4, 'target_hz_change_st': 0.22, 'boundary_quiet_ms_before': 0, 'boundary_quiet_ms_after': 0}
+aa6c1f396da240e9a253243d35ead94ff049264660d846c00a42d78cad399cb0

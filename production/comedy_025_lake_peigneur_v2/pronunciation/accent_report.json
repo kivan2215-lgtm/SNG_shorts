@@ -1,0 +1,188 @@
+[
+ {
+  "block": 3,
+  "word": "буровая.",
+  "index": 3,
+  "silence_trim_ms": 0,
+  "before_db_st": [
+   -2.9,
+   -13.27
+  ],
+  "after_db_st": [
+   -0.71,
+   -8.47
+  ],
+  "guide_db_st": [
+   -5.13,
+   -5.11
+  ],
+  "duration_ratio_before_after_guide": [
+   0.7,
+   0.78,
+   1.0
+  ],
+  "duration_scale": 1.424,
+  "relative_gain_db": 3.3,
+  "target_hz_change_st": 1.0
+ },
+ {
+  "block": 3,
+  "word": "Туда",
+  "index": 4,
+  "silence_trim_ms": 0,
+  "before_db_st": [
+   -0.57,
+   -3.58
+  ],
+  "after_db_st": [
+   0.92,
+   -2.14
+  ],
+  "guide_db_st": [
+   2.09,
+   -0.46
+  ],
+  "duration_ratio_before_after_guide": [
+   0.9,
+   1.15,
+   1.12
+  ],
+  "duration_scale": 1.282,
+  "relative_gain_db": 1.06,
+  "target_hz_change_st": 1.05,
+  "boundary_quiet_ms_before": 0,
+  "boundary_quiet_ms_after": 0
+ },
+ {
+  "block": 3,
+  "word": "Буксир",
+  "index": 11,
+  "silence_trim_ms": 0,
+  "before_db_st": [
+   -4.01,
+   4.73
+  ],
+  "after_db_st": [
+   -2.09,
+   5.09
+  ],
+  "guide_db_st": [
+   0.03,
+   3.84
+  ],
+  "duration_ratio_before_after_guide": [
+   1.0,
+   1.31,
+   1.5
+  ],
+  "duration_scale": 1.209,
+  "relative_gain_db": 1.46,
+  "target_hz_change_st": 0.11
+ },
+ {
+  "block": 4,
+  "word": "«подтопило",
+  "index": 7,
+  "silence_trim_ms": 0,
+  "before_db_st": [
+   -2.25,
+   -0.11
+  ],
+  "after_db_st": [
+   -0.94,
+   0.53
+  ],
+  "guide_db_st": [
+   -2.44,
+   1.36
+  ],
+  "duration_ratio_before_after_guide": [
+   0.87,
+   0.95,
+   0.87
+  ],
+  "duration_scale": 1.108,
+  "relative_gain_db": 0.99,
+  "target_hz_change_st": 0.44
+ },
+ {
+  "block": 5,
+  "word": "заливу.",
+  "index": 5,
+  "silence_trim_ms": 0,
+  "before_db_st": [
+   -6.78,
+   -5.11
+  ],
+  "after_db_st": [
+   -3.39,
+   -2.97
+  ],
+  "guide_db_st": [
+   -2.13,
+   -3.42
+  ],
+  "duration_ratio_before_after_guide": [
+   0.75,
+   0.89,
+   0.87
+  ],
+  "duration_scale": 1.2,
+  "relative_gain_db": 2.32,
+  "target_hz_change_st": 0.9
+ },
+ {
+  "block": 5,
+  "word": "водопад.",
+  "index": 14,
+  "silence_trim_ms": 0,
+  "before_db_st": [
+   -11.11,
+   -8.84
+  ],
+  "after_db_st": [
+   -8.13,
+   -7.31
+  ],
+  "guide_db_st": [
+   -1.98,
+   -2.64
+  ],
+  "duration_ratio_before_after_guide": [
+   0.78,
+   0.94,
+   1.11
+  ],
+  "duration_scale": 1.221,
+  "relative_gain_db": 2.32,
+  "target_hz_change_st": 0.9
+ },
+ {
+  "block": 6,
+  "word": "удочкой.",
+  "index": 8,
+  "silence_trim_ms": 0,
+  "before_db_st": [
+   -1.79,
+   2.33
+  ],
+  "after_db_st": [
+   1.81,
+   2.81
+  ],
+  "guide_db_st": [
+   0.2,
+   2.98
+  ],
+  "duration_ratio_before_after_guide": [
+   1.0,
+   1.21,
+   1.13
+  ],
+  "duration_scale": 1.389,
+  "relative_gain_db": 2.4,
+  "target_hz_change_st": 0.22,
+  "boundary_quiet_ms_before": 0,
+  "boundary_quiet_ms_after": 0
+ }
+]

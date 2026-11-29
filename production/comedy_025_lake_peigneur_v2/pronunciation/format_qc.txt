@@ -1,0 +1,2 @@
+ru 85.6 57 cues; 2565 frames; 0.54 minimum caption seconds
+en 53.9 48 cues; 1617 frames; 0.5 minimum caption seconds
