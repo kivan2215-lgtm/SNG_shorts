@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Main,DejaVu Sans,66,&H00FFFFFF,&H00FFFFFF,&H00101518,&H00101518,-1,0,0,0,100,100,0,0,1,5,1,2,85,125,325,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.14,Main,,0,0,0,,{\fs66}A Louisiana lake
+Dialogue: 0,0:00:01.14,0:00:02.21,Main,,0,0,0,,{\fs66}ate an oil {\c&H006DDCFF&}rig{\r}.
+Dialogue: 0,0:00:02.21,0:00:02.97,Main,,0,0,0,,{\fs66}The wine pairing
+Dialogue: 0,0:00:02.97,0:00:03.69,Main,,0,0,0,,{\fs66}for oil {\c&H006DDCFF&}rig{\r}
+Dialogue: 0,0:00:03.69,0:00:04.25,Main,,0,0,0,,{\fs66}is apparently
+Dialogue: 0,0:00:04.25,0:00:05.84,Main,,0,0,0,,{\fs66}one whole fucking tugboat.
+Dialogue: 0,0:00:06.00,0:00:07.14,Main,,0,0,0,,{\fs66}Nineteen eighty.
+Dialogue: 0,0:00:07.14,0:00:07.90,Main,,0,0,0,,{\fs66}An oil crew
+Dialogue: 0,0:00:07.90,0:00:08.78,Main,,0,0,0,,{\fs66}was drilling above
+Dialogue: 0,0:00:08.78,0:00:09.79,Main,,0,0,0,,{\fs66}a salt {\c&H006DDCFF&}mine{\r}.
+Dialogue: 0,0:00:09.79,0:00:11.44,Main,,0,0,0,,{\fs66}One spectacularly shitty way
+Dialogue: 0,0:00:11.44,0:00:11.78,Main,,0,0,0,,{\fs66}to meet
+Dialogue: 0,0:00:11.78,0:00:13.04,Main,,0,0,0,,{\fs66}the downstairs neighbors.
+Dialogue: 0,0:00:13.17,0:00:14.07,Main,,0,0,0,,{\fs66}Lake water got
+Dialogue: 0,0:00:14.07,0:00:15.03,Main,,0,0,0,,{\fs66}into the {\c&H006DDCFF&}mine{\r}.
+Dialogue: 0,0:00:15.03,0:00:16.48,Main,,0,0,0,,{\fs66}Water dissolves salt,
+Dialogue: 0,0:00:16.48,0:00:17.10,Main,,0,0,0,,{\fs66}so the opening
+Dialogue: 0,0:00:17.10,0:00:18.12,Main,,0,0,0,,{\fs66}kept growing.
+Dialogue: 0,0:00:18.12,0:00:19.11,Main,,0,0,0,,{\fs66}The drain was eating
+Dialogue: 0,0:00:19.11,0:00:20.44,Main,,0,0,0,,{\fs66}the goddamn bathtub.
+Dialogue: 0,0:00:20.56,0:00:21.72,Main,,0,0,0,,{\fs66}The whirlpool swallowed
+Dialogue: 0,0:00:21.72,0:00:23.19,Main,,0,0,0,,{\fs66}eleven {\c&H006DDCFF&}barges{\r} too.
+Dialogue: 0,0:00:23.19,0:00:24.32,Main,,0,0,0,,{\fs66}One missing barge
+Dialogue: 0,0:00:24.32,0:00:25.74,Main,,0,0,0,,{\fs66}is a maritime accident.
+Dialogue: 0,0:00:25.74,0:00:26.42,Main,,0,0,0,,{\fs66}Eleven is
+Dialogue: 0,0:00:26.42,0:00:27.78,Main,,0,0,0,,{\fs66}a fucking tasting menu.
+Dialogue: 0,0:00:27.90,0:00:28.62,Main,,0,0,0,,{\fs66}Every {\c&H006DDCFF&}mine{\r}r
+Dialogue: 0,0:00:28.62,0:00:29.76,Main,,0,0,0,,{\fs66}got out {\c&H006DDCFF&}alive{\r}.
+Dialogue: 0,0:00:29.76,0:00:30.88,Main,,0,0,0,,{\fs66}Bulletproof excuse
+Dialogue: 0,0:00:30.88,0:00:32.39,Main,,0,0,0,,{\fs66}for leaving work early.
+Dialogue: 0,0:00:32.39,0:00:33.33,Main,,0,0,0,,{\fs66}Their fucking office
+Dialogue: 0,0:00:33.33,0:00:34.56,Main,,0,0,0,,{\fs66}had become a marina.
+Dialogue: 0,0:00:34.68,0:00:35.47,Main,,0,0,0,,{\fs66}Then the canal
+Dialogue: 0,0:00:35.47,0:00:36.62,Main,,0,0,0,,{\fs66}ran {\c&H006DDCFF&}backwards{\r}.
+Dialogue: 0,0:00:36.62,0:00:37.62,Main,,0,0,0,,{\fs66}Water cascaded
+Dialogue: 0,0:00:37.62,0:00:38.76,Main,,0,0,0,,{\fs66}into the lake.
+Dialogue: 0,0:00:38.76,0:00:39.58,Main,,0,0,0,,{\fs66}Louisiana got
+Dialogue: 0,0:00:39.58,0:00:40.76,Main,,0,0,0,,{\fs66}its own Niagara Falls
+Dialogue: 0,0:00:40.76,0:00:41.94,Main,,0,0,0,,{\fs66}on a temp contract.
+Dialogue: 0,0:00:42.07,0:00:43.03,Main,,0,0,0,,{\fs66}Then nine {\c&H006DDCFF&}barges{\r}
+Dialogue: 0,0:00:43.03,0:00:44.12,Main,,0,0,0,,{\fs66}floated back up.
+Dialogue: 0,0:00:44.12,0:00:44.99,Main,,0,0,0,,{\fs66}Imagine calling
+Dialogue: 0,0:00:44.99,0:00:46.31,Main,,0,0,0,,{\fs66}your insurer again.
+Dialogue: 0,0:00:46.31,0:00:48.10,Main,,0,0,0,,{\fs66}About those eleven {\c&H006DDCFF&}barges{\r}?
+Dialogue: 0,0:00:48.10,0:00:49.09,Main,,0,0,0,,{\fs66}The lake just issued
+Dialogue: 0,0:00:49.09,0:00:50.56,Main,,0,0,0,,{\fs66}a partial fucking {\c&H006DDCFF&}refund{\r}.
