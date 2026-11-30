@@ -1,0 +1,55 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Sub,Open Sans,66,&H00FFFFFF,&H00FFFFFF,&H00141A20,&H800B1520,-1,0,0,0,100,100,0,0,1,5,1.5,2,88,108,373,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.86,Sub,,0,0,0,,Which fucking {\c&H0077D8FF&}bin{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.86,0:00:02.24,Sub,,0,0,0,,takes a space station?
+Dialogue: 0,0:00:02.24,0:00:03.12,Sub,,0,0,0,,The bastard's got
+Dialogue: 0,0:00:03.12,0:00:04.27,Sub,,0,0,0,,{\c&H0077D8FF&}solar{\c&H00FFFFFF&} panels.
+Dialogue: 0,0:00:04.27,0:00:06.04,Sub,,0,0,0,,{\c&H0077D8FF&}NASA{\c&H00FFFFFF&} got a\N{\c&H0077D8FF&}littering{\c&H00FFFFFF&} {\c&H0077D8FF&}ticket.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:06.04,0:00:07.13,Sub,,0,0,0,,Guess who paid.
+Dialogue: 0,0:00:07.24,0:00:08.74,Sub,,0,0,0,,Skylab was America's
+Dialogue: 0,0:00:08.74,0:00:09.91,Sub,,0,0,0,,first space station.
+Dialogue: 0,0:00:09.91,0:00:11.40,Sub,,0,0,0,,Three crews lived there.
+Dialogue: 0,0:00:11.40,0:00:12.90,Sub,,0,0,0,,It even had a {\c&H0077D8FF&}shower.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:12.90,0:00:13.76,Sub,,0,0,0,,Dumping a mattress
+Dialogue: 0,0:00:13.76,0:00:14.93,Sub,,0,0,0,,is the {\c&H0077D8FF&}tutorial.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:14.93,0:00:15.55,Sub,,0,0,0,,This is the
+Dialogue: 0,0:00:15.55,0:00:16.67,Sub,,0,0,0,,fucking {\c&H0077D8FF&}boss{\c&H00FFFFFF&} fight.
+Dialogue: 0,0:00:16.78,0:00:18.76,Sub,,0,0,0,,In July nineteen\Nseventy-nine,
+Dialogue: 0,0:00:18.76,0:00:20.44,Sub,,0,0,0,,the empty station\Nbroke apart.
+Dialogue: 0,0:00:20.44,0:00:21.21,Sub,,0,0,0,,Chunks streaked
+Dialogue: 0,0:00:21.21,0:00:22.70,Sub,,0,0,0,,over Western Australia.
+Dialogue: 0,0:00:22.70,0:00:23.98,Sub,,0,0,0,,Finally, space junk
+Dialogue: 0,0:00:23.98,0:00:25.44,Sub,,0,0,0,,with free\Nfucking {\c&H0077D8FF&}delivery.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:25.55,0:00:26.93,Sub,,0,0,0,,Esperance\NCouncil jokingly
+Dialogue: 0,0:00:26.93,0:00:27.63,Sub,,0,0,0,,fined {\c&H0077D8FF&}NASA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.63,0:00:29.25,Sub,,0,0,0,,{\c&H0077D8FF&}four{\c&H00FFFFFF&} {\c&H0077D8FF&}hundred{\c&H00FFFFFF&}\NAustralian {\c&H0077D8FF&}dollars{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.25,0:00:30.21,Sub,,0,0,0,,for {\c&H0077D8FF&}littering.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:30.21,0:00:31.41,Sub,,0,0,0,,Just one {\c&H0077D8FF&}ticket.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.41,0:00:32.27,Sub,,0,0,0,,Fair enough.
+Dialogue: 0,0:00:32.27,0:00:33.02,Sub,,0,0,0,,The fucking thing
+Dialogue: 0,0:00:33.02,0:00:33.76,Sub,,0,0,0,,was one piece
+Dialogue: 0,0:00:33.76,0:00:34.79,Sub,,0,0,0,,when they put it out.
+Dialogue: 0,0:00:34.90,0:00:35.93,Sub,,0,0,0,,Three months later,
+Dialogue: 0,0:00:35.93,0:00:37.20,Sub,,0,0,0,,the council wrote it off.
+Dialogue: 0,0:00:37.20,0:00:38.50,Sub,,0,0,0,,Thirty years passed.
+Dialogue: 0,0:00:38.50,0:00:39.53,Sub,,0,0,0,,Somebody saw a {\c&H0077D8FF&}bill{\c&H00FFFFFF&}
+Dialogue: 0,0:00:39.53,0:00:40.47,Sub,,0,0,0,,for zero and thought
+Dialogue: 0,0:00:40.47,0:00:40.93,Sub,,0,0,0,,it could use
+Dialogue: 0,0:00:40.93,0:00:42.06,Sub,,0,0,0,,a fucking tip {\c&H0077D8FF&}jar.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.17,0:00:43.51,Sub,,0,0,0,,In two thousand nine,
+Dialogue: 0,0:00:43.51,0:00:44.47,Sub,,0,0,0,,DJ Scott Barley
+Dialogue: 0,0:00:44.47,0:00:45.11,Sub,,0,0,0,,raised the money
+Dialogue: 0,0:00:45.11,0:00:46.62,Sub,,0,0,0,,from American {\c&H0077D8FF&}listeners.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.62,0:00:47.60,Sub,,0,0,0,,Absolute bastard
+Dialogue: 0,0:00:47.60,0:00:48.78,Sub,,0,0,0,,of a pledge drive.
+Dialogue: 0,0:00:48.78,0:00:49.59,Sub,,0,0,0,,{\c&H0077D8FF&}Four{\c&H00FFFFFF&} {\c&H0077D8FF&}hundred{\c&H00FFFFFF&} bucks
+Dialogue: 0,0:00:49.59,0:00:50.71,Sub,,0,0,0,,and nobody even gets
+Dialogue: 0,0:00:50.71,0:00:51.86,Sub,,0,0,0,,a fucking {\c&H0077D8FF&}tote{\c&H00FFFFFF&} bag.
