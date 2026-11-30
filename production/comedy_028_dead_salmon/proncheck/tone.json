@@ -1,0 +1,86 @@
+{
+ "/workspace/voice_sample/v4/ref.wav": {
+  "duration": 10.82,
+  "f0_quarters": [
+   260.1,
+   227.8,
+   230.3,
+   260.2
+  ],
+  "f0_median": 247.4,
+  "active_dbfs": -16.71,
+  "max_neighbor_window_jump_st": 3.57
+ },
+ "ru0.wav": {
+  "duration": 7.84,
+  "f0_quarters": [
+   197.5,
+   196.0,
+   200.3,
+   204.4
+  ],
+  "f0_median": 199.9,
+  "active_dbfs": -17.65,
+  "max_neighbor_window_jump_st": 4.67
+ },
+ "ru1.wav": {
+  "duration": 19.467,
+  "f0_quarters": [
+   217.8,
+   233.6,
+   211.9,
+   178.6
+  ],
+  "f0_median": 212.0,
+  "active_dbfs": -17.22,
+  "max_neighbor_window_jump_st": 4.57
+ },
+ "ru2.wav": {
+  "duration": 9.37,
+  "f0_quarters": [
+   218.4,
+   222.4,
+   262.5,
+   204.1
+  ],
+  "f0_median": 221.8,
+  "active_dbfs": -17.25,
+  "max_neighbor_window_jump_st": 7.52
+ },
+ "ru3.wav": {
+  "duration": 15.991,
+  "f0_quarters": [
+   236.2,
+   243.4,
+   239.7,
+   200.7
+  ],
+  "f0_median": 230.9,
+  "active_dbfs": -17.73,
+  "max_neighbor_window_jump_st": 7.35
+ },
+ "ru4.wav": {
+  "duration": 16.538,
+  "f0_quarters": [
+   224.9,
+   220.3,
+   233.5,
+   187.8
+  ],
+  "f0_median": 216.6,
+  "active_dbfs": -17.13,
+  "max_neighbor_window_jump_st": 6.8
+ },
+ "ru5.wav": {
+  "duration": 12.2,
+  "f0_quarters": [
+   225.6,
+   206.5,
+   204.7,
+   189.3
+  ],
+  "f0_median": 204.9,
+  "active_dbfs": -17.34,
+  "max_neighbor_window_jump_st": 4.4
+ }
+}

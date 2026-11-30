@@ -1,0 +1,53 @@
+{
+ "1": [
+  {
+   "src": "b1.wav"
+  },
+  {
+   "src": "retry1end.wav"
+  }
+ ],
+ "3": [
+  {
+   "src": "b3.wav",
+   "words": [
+    0,
+    15
+   ]
+  },
+  {
+   "src": "insert3.wav"
+  },
+  {
+   "src": "b3.wav",
+   "words": [
+    15,
+    25
+   ]
+  }
+ ],
+ "4": [
+  {
+   "src": "retry4start.wav"
+  },
+  {
+   "src": "b4.wav",
+   "words": [
+    7,
+    33
+   ]
+  }
+ ],
+ "5": [
+  {
+   "src": "opt5.wav"
+  },
+  {
+   "src": "b5.wav",
+   "words": [
+    6,
+    26
+   ]
+  }
+ ]
+}

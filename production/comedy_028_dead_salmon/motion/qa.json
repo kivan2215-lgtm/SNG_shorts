@@ -1,0 +1,38 @@
+{
+ "scan_ru": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "voxels_ru": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "correction_ru": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "prize_ru": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "signal_ru": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "null_ru": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "scan_en": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "voxels_en": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "correction_en": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "prize_en": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "signal_en": {
+  "largest_pixel_change_lower_quarter": 0
+ },
+ "null_en": {
+  "largest_pixel_change_lower_quarter": 0
+ }
+}

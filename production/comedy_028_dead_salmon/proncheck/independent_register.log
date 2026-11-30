@@ -1,0 +1,27 @@
+F0[p20,median,p80], active dBFS
+1.before 4.34 [180.8, 208.5, 221.1, -16.7]
+1.joke 5.048 [152.9, 178.8, 208.7, -17.7]
+1.after 3.799 [194.5, 217.6, 237.5, -17.2]
+3.before 4.19 [200.6, 226.6, 256.8, -17.4]
+3.joke 5.17 [207.3, 246.9, 280.6, -17.8]
+3.after 4.772 [177.6, 212.1, 240.4, -17.7]
+/bin/sh: 1: sox: not found
+SoX could not be found!
+
+    If you do not have SoX, proceed here:
+     - - - http://sox.sourceforge.net/ - - -
+
+    If you do (or think that you should) have SoX, double-check your
+    path variables.
+    
+
+********
+Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.
+********
+ 
+speaker cosine 1.before 1.joke 0.9896
+speaker cosine 1.joke 1.after 0.991
+speaker cosine 1.before 1.after 0.9899
+speaker cosine 3.before 3.joke 0.9896
+speaker cosine 3.joke 3.after 0.9878
+speaker cosine 3.before 3.after 0.993

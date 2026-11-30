@@ -1,0 +1,61 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Sub,Open Sans,67,&H00FFFFFF,&H00FFFFFF,&H00141A20,&H800B1520,-1,0,0,0,100,100,0,0,1,5,1.5,2,88,108,373,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:00.84,Sub,,0,0,0,,A {\c&H0077D8FF&}dead{\c&H00FFFFFF&} {\c&H0077D8FF&}salmon{\c&H00FFFFFF&}
+Dialogue: 0,0:00:00.84,0:00:02.31,Sub,,0,0,0,,had its {\c&H0077D8FF&}brain{\c&H00FFFFFF&} scanned.
+Dialogue: 0,0:00:02.31,0:00:03.42,Sub,,0,0,0,,Scientists asked it
+Dialogue: 0,0:00:03.42,0:00:05.05,Sub,,0,0,0,,to read human {\c&H0077D8FF&}emotions.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:05.05,0:00:06.50,Sub,,0,0,0,,Here's the\Nfucked-up part.
+Dialogue: 0,0:00:06.50,0:00:07.48,Sub,,0,0,0,,On paper, {\c&H0077D8FF&}dinner{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.48,0:00:08.74,Sub,,0,0,0,,appeared to give a shit.
+Dialogue: 0,0:00:08.85,0:00:10.21,Sub,,0,0,0,,In two {\c&H0077D8FF&}thousand{\c&H00FFFFFF&} five,
+Dialogue: 0,0:00:10.21,0:00:11.91,Sub,,0,0,0,,researchers bought\Na whole {\c&H0077D8FF&}salmon,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.91,0:00:12.41,Sub,,0,0,0,,slid it into
+Dialogue: 0,0:00:12.41,0:00:13.31,Sub,,0,0,0,,an MRI {\c&H0077D8FF&}scanner{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.31,0:00:13.89,Sub,,0,0,0,,and showed it
+Dialogue: 0,0:00:13.89,0:00:15.05,Sub,,0,0,0,,photos of people.
+Dialogue: 0,0:00:15.05,0:00:16.60,Sub,,0,0,0,,Hell of a job interview.
+Dialogue: 0,0:00:16.60,0:00:17.48,Sub,,0,0,0,,Their only applicant
+Dialogue: 0,0:00:17.48,0:00:19.04,Sub,,0,0,0,,had a fucking {\c&H0077D8FF&}barcode.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:19.04,0:00:20.59,Sub,,0,0,0,,Three days on probation?
+Dialogue: 0,0:00:20.59,0:00:21.43,Sub,,0,0,0,,He'll fucking spoil
+Dialogue: 0,0:00:21.43,0:00:22.47,Sub,,0,0,0,,before payday.
+Dialogue: 0,0:00:22.58,0:00:24.39,Sub,,0,0,0,,Picture a couple arguing.
+Dialogue: 0,0:00:24.39,0:00:25.69,Sub,,0,0,0,,Which one's upset?
+Dialogue: 0,0:00:25.69,0:00:26.78,Sub,,0,0,0,,My wife says she's {\c&H0077D8FF&}fine{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.78,0:00:27.24,Sub,,0,0,0,,and I need
+Dialogue: 0,0:00:27.24,0:00:29.08,Sub,,0,0,0,,a fucking crisis\Nnegotiator.
+Dialogue: 0,0:00:29.08,0:00:30.15,Sub,,0,0,0,,Apparently this is where
+Dialogue: 0,0:00:30.15,0:00:31.32,Sub,,0,0,0,,you bring in {\c&H0077D8FF&}seafood.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.43,0:00:32.13,Sub,,0,0,0,,Then a {\c&H0077D8FF&}patch{\c&H00FFFFFF&}
+Dialogue: 0,0:00:32.13,0:00:33.58,Sub,,0,0,0,,showed up on the scan.
+Dialogue: 0,0:00:33.58,0:00:35.60,Sub,,0,0,0,,Imagine that\Nfucking obituary.
+Dialogue: 0,0:00:35.60,0:00:36.69,Sub,,0,0,0,,Died Thursday.
+Dialogue: 0,0:00:36.69,0:00:37.20,Sub,,0,0,0,,Took the news
+Dialogue: 0,0:00:37.20,0:00:38.12,Sub,,0,0,0,,pretty fucking hard
+Dialogue: 0,0:00:38.12,0:00:39.13,Sub,,0,0,0,,on Friday.
+Dialogue: 0,0:00:39.13,0:00:40.85,Sub,,0,0,0,,Before anybody\Ncalls a medium,
+Dialogue: 0,0:00:40.85,0:00:41.75,Sub,,0,0,0,,can we please {\c&H0077D8FF&}exorcise{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.75,0:00:43.12,Sub,,0,0,0,,the fucking spreadsheet?
+Dialogue: 0,0:00:43.23,0:00:44.18,Sub,,0,0,0,,They tested over
+Dialogue: 0,0:00:44.18,0:00:45.92,Sub,,0,0,0,,eight {\c&H0077D8FF&}thousand{\c&H00FFFFFF&}\Ntiny regions.
+Dialogue: 0,0:00:45.92,0:00:46.70,Sub,,0,0,0,,Give random {\c&H0077D8FF&}noise{\c&H00FFFFFF&}
+Dialogue: 0,0:00:46.70,0:00:47.82,Sub,,0,0,0,,that many screen tests
+Dialogue: 0,0:00:47.82,0:00:48.84,Sub,,0,0,0,,and some little bastard
+Dialogue: 0,0:00:48.84,0:00:50.00,Sub,,0,0,0,,gets a {\c&H0077D8FF&}callback.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:50.00,0:00:51.75,Sub,,0,0,0,,Correct for all\Nthose tests?
+Dialogue: 0,0:00:51.75,0:00:53.41,Sub,,0,0,0,,Nothing {\c&H0077D8FF&}significant{\c&H00FFFFFF&}\Nsurvived.
+Dialogue: 0,0:00:53.52,0:00:54.32,Sub,,0,0,0,,In twenty twelve
+Dialogue: 0,0:00:54.32,0:00:54.94,Sub,,0,0,0,,they won an
+Dialogue: 0,0:00:54.94,0:00:56.47,Sub,,0,0,0,,Ig Nobel {\c&H0077D8FF&}Prize.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:56.47,0:00:57.58,Sub,,0,0,0,,Next time the\N{\c&H0077D8FF&}fish{\c&H00FFFFFF&} counter
+Dialogue: 0,0:00:57.58,0:00:59.34,Sub,,0,0,0,,asks, whole or filleted?
+Dialogue: 0,0:00:59.34,0:01:00.89,Sub,,0,0,0,,Leave the\Nfucking head on.
+Dialogue: 0,0:01:00.89,0:01:02.08,Sub,,0,0,0,,My wife's {\c&H0077D8FF&}fine{\c&H00FFFFFF&} again.
