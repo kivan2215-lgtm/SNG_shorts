@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Sub,Open Sans,66,&H00FFFFFF,&H00FFFFFF,&H00141A20,&H800B1520,-1,0,0,0,100,100,0,0,1,5,1.5,2,88,108,373,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.68,Sub,,0,0,0,,Imagine getting\Na {\c&H0077D8FF&}littering{\c&H00FFFFFF&} {\c&H0077D8FF&}ticket{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.68,0:00:03.20,Sub,,0,0,0,,for dropping your\Nfucking {\c&H0077D8FF&}apartment{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.20,0:00:04.23,Sub,,0,0,0,,on Australia.
+Dialogue: 0,0:00:04.23,0:00:05.32,Sub,,0,0,0,,{\c&H0077D8FF&}NASA{\c&H00FFFFFF&} did.
+Dialogue: 0,0:00:05.32,0:00:06.10,Sub,,0,0,0,,Somebody else
+Dialogue: 0,0:00:06.10,0:00:07.25,Sub,,0,0,0,,picked up the tab.
+Dialogue: 0,0:00:07.36,0:00:08.86,Sub,,0,0,0,,Skylab was America's
+Dialogue: 0,0:00:08.86,0:00:10.03,Sub,,0,0,0,,first space station.
+Dialogue: 0,0:00:10.03,0:00:11.52,Sub,,0,0,0,,Three crews lived there.
+Dialogue: 0,0:00:11.52,0:00:13.06,Sub,,0,0,0,,They even had a {\c&H0077D8FF&}shower.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.06,0:00:13.90,Sub,,0,0,0,,Whose turn is it
+Dialogue: 0,0:00:13.90,0:00:15.12,Sub,,0,0,0,,to scrape all the pubes
+Dialogue: 0,0:00:15.12,0:00:16.35,Sub,,0,0,0,,off the fucking ceiling?
+Dialogue: 0,0:00:16.46,0:00:18.46,Sub,,0,0,0,,In July nineteen\Nseventy-nine,
+Dialogue: 0,0:00:18.46,0:00:20.12,Sub,,0,0,0,,the empty station\Nbroke apart.
+Dialogue: 0,0:00:20.12,0:00:20.96,Sub,,0,0,0,,{\c&H0077D8FF&}Pieces{\c&H00FFFFFF&} streaked
+Dialogue: 0,0:00:20.96,0:00:22.49,Sub,,0,0,0,,over Western Australia.
+Dialogue: 0,0:00:22.49,0:00:23.59,Sub,,0,0,0,,Shooting star?
+Dialogue: 0,0:00:23.59,0:00:24.69,Sub,,0,0,0,,Make a wish.
+Dialogue: 0,0:00:24.69,0:00:25.81,Sub,,0,0,0,,Shooting bathroom?
+Dialogue: 0,0:00:25.81,0:00:27.06,Sub,,0,0,0,,Check the fucking {\c&H0077D8FF&}roof.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.17,0:00:28.57,Sub,,0,0,0,,Esperance\NCouncil jokingly
+Dialogue: 0,0:00:28.57,0:00:29.22,Sub,,0,0,0,,fined {\c&H0077D8FF&}NASA{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.22,0:00:29.89,Sub,,0,0,0,,{\c&H0077D8FF&}four{\c&H00FFFFFF&} {\c&H0077D8FF&}hundred{\c&H00FFFFFF&} {\c&H0077D8FF&}dollars{\c&H00FFFFFF&}
+Dialogue: 0,0:00:29.89,0:00:31.13,Sub,,0,0,0,,for {\c&H0077D8FF&}littering.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:31.13,0:00:32.47,Sub,,0,0,0,,Picture the form.
+Dialogue: 0,0:00:32.47,0:00:33.55,Sub,,0,0,0,,Cigarette butt?
+Dialogue: 0,0:00:33.55,0:00:34.46,Sub,,0,0,0,,Dog shit?
+Dialogue: 0,0:00:34.46,0:00:35.46,Sub,,0,0,0,,One lightly used
+Dialogue: 0,0:00:35.46,0:00:36.68,Sub,,0,0,0,,orbital laboratory?
+Dialogue: 0,0:00:36.79,0:00:37.84,Sub,,0,0,0,,Three months later,
+Dialogue: 0,0:00:37.84,0:00:39.09,Sub,,0,0,0,,the council wrote it off.
+Dialogue: 0,0:00:39.09,0:00:40.26,Sub,,0,0,0,,Thirty years later,
+Dialogue: 0,0:00:40.26,0:00:41.16,Sub,,0,0,0,,someone still wanted
+Dialogue: 0,0:00:41.16,0:00:41.84,Sub,,0,0,0,,to pay.
+Dialogue: 0,0:00:41.84,0:00:42.84,Sub,,0,0,0,,The {\c&H0077D8FF&}paperwork{\c&H00FFFFFF&} had
+Dialogue: 0,0:00:42.84,0:00:44.02,Sub,,0,0,0,,a better fucking\Nheat shield
+Dialogue: 0,0:00:44.02,0:00:44.94,Sub,,0,0,0,,than Skylab.
+Dialogue: 0,0:00:45.05,0:00:46.36,Sub,,0,0,0,,In two thousand nine,
+Dialogue: 0,0:00:46.36,0:00:47.67,Sub,,0,0,0,,{\c&H0077D8FF&}radio{\c&H00FFFFFF&} host Scott Barley
+Dialogue: 0,0:00:47.67,0:00:48.35,Sub,,0,0,0,,raised the money
+Dialogue: 0,0:00:48.35,0:00:49.76,Sub,,0,0,0,,from American {\c&H0077D8FF&}listeners.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.76,0:00:50.43,Sub,,0,0,0,,You tune in
+Dialogue: 0,0:00:50.43,0:00:51.41,Sub,,0,0,0,,for a traffic report
+Dialogue: 0,0:00:51.41,0:00:52.25,Sub,,0,0,0,,and end up splitting
+Dialogue: 0,0:00:52.25,0:00:53.69,Sub,,0,0,0,,Earth's fucking\Ncleaning {\c&H0077D8FF&}bill.{\c&H00FFFFFF&}

@@ -1,0 +1,184 @@
+[
+  {
+    "start": 0.0,
+    "key": "ranger",
+    "anchor": "",
+    "block": 0,
+    "end": 1.68
+  },
+  {
+    "start": 1.68,
+    "key": "bathroom",
+    "anchor": "for dropping",
+    "block": 0,
+    "end": 3.2
+  },
+  {
+    "start": 3.2,
+    "key": "paddock",
+    "anchor": "on Australia",
+    "block": 0,
+    "end": 4.2299999999999995
+  },
+  {
+    "start": 4.2299999999999995,
+    "key": "control",
+    "anchor": "NASA did",
+    "block": 0,
+    "end": 5.32
+  },
+  {
+    "start": 5.32,
+    "key": "postie",
+    "anchor": "Somebody else",
+    "block": 0,
+    "end": 7.36
+  },
+  {
+    "start": 7.36,
+    "key": "station",
+    "anchor": "",
+    "block": 1,
+    "end": 10.030000000000001
+  },
+  {
+    "start": 10.030000000000001,
+    "key": "crew",
+    "anchor": "Three crews",
+    "block": 1,
+    "end": 11.52
+  },
+  {
+    "start": 11.52,
+    "key": "shower",
+    "anchor": "They even",
+    "block": 1,
+    "end": 13.06
+  },
+  {
+    "start": 13.06,
+    "key": "ceiling",
+    "anchor": "Whose turn",
+    "block": 1,
+    "end": 16.46
+  },
+  {
+    "start": 16.46,
+    "key": "sky",
+    "anchor": "",
+    "block": 2,
+    "end": 18.46
+  },
+  {
+    "start": 18.46,
+    "key": "orbit",
+    "anchor": "the empty",
+    "block": 2,
+    "end": 20.12
+  },
+  {
+    "start": 20.12,
+    "key": "map",
+    "anchor": "Pieces streaked",
+    "block": 2,
+    "end": 22.490000000000002
+  },
+  {
+    "start": 22.490000000000002,
+    "key": "witness",
+    "anchor": "Shooting star",
+    "block": 2,
+    "end": 24.69
+  },
+  {
+    "start": 24.69,
+    "key": "roof",
+    "anchor": "Shooting bathroom",
+    "block": 2,
+    "end": 27.17
+  },
+  {
+    "start": 27.17,
+    "key": "office",
+    "anchor": "",
+    "block": 3,
+    "end": 28.57
+  },
+  {
+    "start": 28.57,
+    "key": "ticket",
+    "anchor": "fined NASA",
+    "block": 3,
+    "end": 31.130000000000003
+  },
+  {
+    "start": 31.130000000000003,
+    "key": "form",
+    "anchor": "Picture the form",
+    "block": 3,
+    "end": 36.79
+  },
+  {
+    "start": 36.79,
+    "key": "stamp",
+    "anchor": "",
+    "block": 4,
+    "end": 39.089999999999996
+  },
+  {
+    "start": 39.089999999999996,
+    "key": "clock",
+    "anchor": "Thirty years",
+    "block": 4,
+    "end": 40.26
+  },
+  {
+    "start": 40.26,
+    "key": "mail",
+    "anchor": "someone still",
+    "block": 4,
+    "end": 41.839999999999996
+  },
+  {
+    "start": 41.839999999999996,
+    "key": "archivefile",
+    "anchor": "The paperwork",
+    "block": 4,
+    "end": 43.519999999999996
+  },
+  {
+    "start": 43.519999999999996,
+    "key": "debris",
+    "anchor": "heat shield",
+    "block": 4,
+    "end": 45.05
+  },
+  {
+    "start": 45.05,
+    "key": "radio",
+    "anchor": "",
+    "block": 5,
+    "end": 47.669999999999995
+  },
+  {
+    "start": 47.669999999999995,
+    "key": "paid",
+    "anchor": "raised the",
+    "block": 5,
+    "end": 49.76
+  },
+  {
+    "start": 49.76,
+    "key": "listeners",
+    "anchor": "You tune",
+    "block": 5,
+    "end": 51.41
+  },
+  {
+    "start": 51.41,
+    "key": "bins",
+    "anchor": "and end up",
+    "block": 5,
+    "end": 53.919999999999995
+  }
+]

@@ -1,0 +1,4 @@
+# SNG Comedy 026 — Skylab
+Two 9:16 edits on the Esperance littering ticket. Verified topic register through comedy 025. Open with disposing of a space station. Introduce its habitable interior, its reentry above the Indian Ocean and Australia, the council’s joke and the three-month write-off. Reveal the source of the 2009 money in the last act.
+Russian V4 narration and native English library voice. Map and explanatory model are editorial. Photographic comedy inserts depict metaphors and re-creations. Historical orbital imagery, crew and debris are identified by asset in the archive manifest. Use separate phrase timings and picture cuts for each language.
+Acceptance: 1080 × 1920 progressive at 30 FPS, AAC, complete audio and picture decode, 2–5 words per subtitle, visual spot checks at phone size, no excessive dead air, identity of the radio participants deferred until the payoff.
