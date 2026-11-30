@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Sub,Open Sans,67,&H00FFFFFF,&H00FFFFFF,&H00141A20,&H800B1520,-1,0,0,0,100,100,0,0,1,5,1.5,2,88,108,373,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.00,0:00:01.16,Sub,,0,0,0,,Does the fucking {\c&H0077D8FF&}yogurt{\c&H00FFFFFF&}
+Dialogue: 0,0:00:01.16,0:00:02.31,Sub,,0,0,0,,know the next move?
+Dialogue: 0,0:00:02.31,0:00:04.15,Sub,,0,0,0,,At the world chess\N{\c&H0077D8FF&}championship,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:04.15,0:00:05.09,Sub,,0,0,0,,somebody actually had
+Dialogue: 0,0:00:05.09,0:00:06.03,Sub,,0,0,0,,to sit down and write
+Dialogue: 0,0:00:06.03,0:00:07.23,Sub,,0,0,0,,a rule about {\c&H0077D8FF&}dessert.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:07.34,0:00:08.91,Sub,,0,0,0,,Baguio, the Philippines,
+Dialogue: 0,0:00:08.91,0:00:10.52,Sub,,0,0,0,,nineteen seventy-eight.
+Dialogue: 0,0:00:10.52,0:00:11.95,Sub,,0,0,0,,Champion\NAnatoly {\c&H0077D8FF&}Karpov{\c&H00FFFFFF&}
+Dialogue: 0,0:00:11.95,0:00:13.51,Sub,,0,0,0,,faced Viktor {\c&H0077D8FF&}Korchnoi.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.51,0:00:14.69,Sub,,0,0,0,,During game two,
+Dialogue: 0,0:00:14.69,0:00:15.75,Sub,,0,0,0,,a waiter brought {\c&H0077D8FF&}Karpov{\c&H00FFFFFF&}
+Dialogue: 0,0:00:15.75,0:00:17.28,Sub,,0,0,0,,a glass of {\c&H0077D8FF&}purple{\c&H00FFFFFF&} {\c&H0077D8FF&}yogurt.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:17.39,0:00:18.49,Sub,,0,0,0,,The challenger's camp
+Dialogue: 0,0:00:18.49,0:00:19.79,Sub,,0,0,0,,formally objected.
+Dialogue: 0,0:00:19.79,0:00:21.03,Sub,,0,0,0,,The {\c&H0077D8FF&}delivery{\c&H00FFFFFF&} could carry
+Dialogue: 0,0:00:21.03,0:00:22.17,Sub,,0,0,0,,a {\c&H0077D8FF&}coded{\c&H00FFFFFF&} {\c&H0077D8FF&}message.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:22.17,0:00:23.72,Sub,,0,0,0,,No cheating was proved.
+Dialogue: 0,0:00:23.72,0:00:24.98,Sub,,0,0,0,,As evidence goes,
+Dialogue: 0,0:00:24.98,0:00:25.64,Sub,,0,0,0,,this shit needed
+Dialogue: 0,0:00:25.64,0:00:26.38,Sub,,0,0,0,,a {\c&H0077D8FF&}fridge.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:26.38,0:00:27.42,Sub,,0,0,0,,Try interrogating
+Dialogue: 0,0:00:27.42,0:00:28.40,Sub,,0,0,0,,the little fucker.
+Dialogue: 0,0:00:28.40,0:00:30.33,Sub,,0,0,0,,His alibi expires\NThursday.
+Dialogue: 0,0:00:30.44,0:00:31.82,Sub,,0,0,0,,Imagine spending\Nten years
+Dialogue: 0,0:00:31.82,0:00:32.84,Sub,,0,0,0,,learning Russian,
+Dialogue: 0,0:00:32.84,0:00:34.04,Sub,,0,0,0,,intercepting a\Nvital {\c&H0077D8FF&}message{\c&H00FFFFFF&}
+Dialogue: 0,0:00:34.04,0:00:34.78,Sub,,0,0,0,,and finding out
+Dialogue: 0,0:00:34.78,0:00:36.23,Sub,,0,0,0,,the bastard's\Nin {\c&H0077D8FF&}blueberry.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.23,0:00:37.23,Sub,,0,0,0,,Who's fucking fluent
+Dialogue: 0,0:00:37.23,0:00:38.10,Sub,,0,0,0,,in {\c&H0077D8FF&}blueberry?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:38.21,0:00:39.11,Sub,,0,0,0,,Officials set
+Dialogue: 0,0:00:39.11,0:00:40.25,Sub,,0,0,0,,a {\c&H0077D8FF&}delivery{\c&H00FFFFFF&} time.
+Dialogue: 0,0:00:40.25,0:00:41.86,Sub,,0,0,0,,Any color except {\c&H0077D8FF&}purple?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:41.86,0:00:42.90,Sub,,0,0,0,,Tell the chief {\c&H0077D8FF&}arbiter{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.90,0:00:44.05,Sub,,0,0,0,,before the game.
+Dialogue: 0,0:00:44.05,0:00:45.11,Sub,,0,0,0,,Sacrifice your {\c&H0077D8FF&}queen{\c&H00FFFFFF&}
+Dialogue: 0,0:00:45.11,0:00:46.01,Sub,,0,0,0,,on impulse.
+Dialogue: 0,0:00:46.01,0:00:47.05,Sub,,0,0,0,,For {\c&H0077D8FF&}strawberry,{\c&H00FFFFFF&}
+Dialogue: 0,0:00:47.05,0:00:47.53,Sub,,0,0,0,,give the man
+Dialogue: 0,0:00:47.53,0:00:48.54,Sub,,0,0,0,,a fucking heads-up.
+Dialogue: 0,0:00:48.68,0:00:49.97,Sub,,0,0,0,,{\c&H0077D8FF&}Karpov{\c&H00FFFFFF&} kept the {\c&H0077D8FF&}title{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.97,0:00:51.39,Sub,,0,0,0,,after thirty-two games.
+Dialogue: 0,0:00:51.39,0:00:52.73,Sub,,0,0,0,,I'd watch the\Nentire match
+Dialogue: 0,0:00:52.73,0:00:53.27,Sub,,0,0,0,,just to hear
+Dialogue: 0,0:00:53.27,0:00:54.89,Sub,,0,0,0,,one TV {\c&H0077D8FF&}director{\c&H00FFFFFF&} shout,
+Dialogue: 0,0:00:54.89,0:00:56.08,Sub,,0,0,0,,cut to the fucking {\c&H0077D8FF&}yogurt.{\c&H00FFFFFF&}

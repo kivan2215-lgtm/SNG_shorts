@@ -1,0 +1,2 @@
+RU 78.23 s · 2347 frames · 56 subtitles · 32 shots · -15.95 LUFS, -1.54 dBTP · full MP4 decode OK
+EN 56.30 s · 1689 frames · 47 subtitles · 29 shots · -16.88 LUFS, -1.33 dBTP · full MP4 decode OK
