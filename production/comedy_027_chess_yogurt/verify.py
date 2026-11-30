@@ -5,7 +5,7 @@ import numpy as np
 def run(cmd):
     return subprocess.run(cmd,stdout=subprocess.PIPE,stderr=subprocess.PIPE,check=True)
 for lang in sys.argv[1:] or ('ru','en'):
-    target=f'SNG_COMEDY_027_CHESS_YOGURT_{lang.upper()}_V{3 if lang=="ru" else 2}.mp4'
+    target=f'SNG_COMEDY_027_CHESS_YOGURT_{lang.upper()}_V{4 if lang=="ru" else 2}.mp4'
     meta=json.loads(run(['ffprobe','-v','error','-show_streams','-show_format','-of','json',target]).stdout)
     v,a=meta['streams']
     assert (v['width'],v['height'],v['r_frame_rate'],v['codec_name'],a['codec_name'])==(1080,1920,'30/1','h264','aac')

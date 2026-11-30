@@ -121,7 +121,7 @@ Path(lang+'.shots.json').write_text(json.dumps(scenes,ensure_ascii=False,indent=
 Path(lang+'.cues.json').write_text(json.dumps(titles,ensure_ascii=False,indent=2))
 v=np.concatenate(voice)
 if ru:
-    audio_file='SNG_COMEDY_027_CHESS_YOGURT_RU_V3_VOICE.mp3'
+    audio_file='SNG_COMEDY_027_CHESS_YOGURT_RU_V4_VOICE.mp3'
     tmp_voice=audio_file.replace('.mp3','.work.mp3')
     subprocess.run(['ffmpeg','-y','-nostdin','-loglevel','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-',
                     '-af','highpass=f=60,equalizer=f=290:t=q:w=1.2:g=-0.9,equalizer=f=2900:t=q:w=1.1:g=1,loudnorm=I=-16:TP=-1.5:LRA=10',
@@ -133,7 +133,7 @@ mix=v+music
 write(lang+'mix.wav',sr,np.int16(np.clip(mix,-.992,.992)*32767))
 print('timeline',lang,round(clock,3),len(scenes),len(titles),diagnostic,'peak',max(abs(mix)),flush=True)
 if '--audio' in sys.argv:sys.exit()
-out=f'SNG_COMEDY_027_CHESS_YOGURT_{lang.upper()}_V{3 if lang=="ru" else 2}.mp4'
+out=f'SNG_COMEDY_027_CHESS_YOGURT_{lang.upper()}_V{4 if lang=="ru" else 2}.mp4'
 tmp=out[:-4]+'.work.mp4'
 cmd=['ffmpeg','-nostdin','-y','-hide_banner','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s','720x1280','-r','30','-i','-', '-i',lang+'mix.wav','-vf','scale=1080:1920:flags=lanczos,ass='+lang+'.ass','-af','highpass=f=60,equalizer=f=290:t=q:w=1.2:g=-0.9,equalizer=f=2900:t=q:w=1.1:g=1.0,loudnorm=I=-16:TP=-1.5:LRA=10'+f',aresample=48000,atrim=end={round(clock*fps)/fps:.8f}','-c:v','libx264','-threads','3','-preset','veryfast','-crf','23','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-ar','48000','-movflags','+faststart',tmp]
 p=subprocess.Popen(cmd,stdin=subprocess.PIPE)

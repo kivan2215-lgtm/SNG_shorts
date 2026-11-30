@@ -1,2 +1,3 @@
-RU 84.43 s · 2533 frames · 60 subtitles · 35 shots · -15.97 LUFS, -1.48 dBTP · full MP4 decode OK
+RU 83.53 s · 2506 frames · 60 subtitles · 35 shots · -15.96 LUFS, -1.48 dBTP · full MP4 decode OK
+Waiter punchline starts at 47.242
 EN 57.20 s · 1716 frames · 48 subtitles · 30 shots · -16.82 LUFS, -1.40 dBTP · full MP4 decode OK
