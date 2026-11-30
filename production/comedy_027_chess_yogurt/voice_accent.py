@@ -108,6 +108,9 @@ def accent(x,sr,word,letters,left,right,ref,force):
  pitch_dn=np.clip(.13+.10*tone_def,.13,.64)
  extra_len=np.clip(.045+.012*energy_def+(.65 if force else .28)*duration_def,.045,.43 if force else .28)
  if not force:boost*=.8;pitch_up*=.8;extra_len*=.8
+ if force=='gentle':
+  # Let the in-character timing carry most of the stress.
+  boost*=.82;pitch_up*=.42;pitch_dn*=.42;extra_len*=.90
  other=[p for p in n if p!=main]
  dur=len(part)/sr;grid=np.linspace(0,dur,max(3,round(dur/.002)+1))
  # A fixed integral preserves phrase endpoints, and PSOLA preserves the original glottal timbre.
@@ -177,6 +180,7 @@ def main():
  flags=ROOT/'proncheck/targeted_accents.json'
  focused=set(tuple(x) for x in json.loads(flags.read_text())) if flags.is_file() else set()
  focused.update(tuple(map(int,p.split(':'))) for p in args.at)
+ gf=ROOT/'proncheck/gentle_accents.json';gentle=set(tuple(z) for z in json.loads(gf.read_text())) if gf.exists() else set()
  refs=json.loads((ROOT/'stress_work/guides.json').read_text());rows=json.loads((src/'anchors.json').read_text())
  report=[]
  targets=set(refs)
@@ -195,7 +199,7 @@ def main():
    bef=next((v['last'] for v in row[:j][::-1] if v),0.)
    aft=next((v['first'] for v in row[k+1:] if v),len(x)/sr)
    left=max(0.,letters[0]-.065,.5*(bef+letters[0]));right=min(len(x)/sr,letters[-1]+.085,.5*(aft+letters[-1]))
-   x,reloc,info=accent(x,sr,group,letters,left,right,refs[w],(i,j) in focused)
+   x,reloc,info=accent(x,sr,group,letters,left,right,refs[w],'gentle' if (i,j) in gentle else (i,j) in focused)
    shift_anchors(row,reloc)
    if (i,j) in focused and w=='корчной':x=formant_accent(x,sr,w,row[j]['letters'])
    if join:info.update(boundary_quiet_ms_before=round(1000*prev_gap),boundary_quiet_ms_after=round(1000*quiet_gap(x,sr,row,*join)))

@@ -1,18 +1,19 @@
-# SNG Comedy 027 · Багио, 1978
+# Йогурт в Багио — V2
 
 ## Русский
+
 **Конь ходит буквой «Г». А как ходит йогурт?**
 
-На чемпионате мира по шахматам Анатолию Карпову принесли фиолетовый йогурт. Команда Виктора Корчного подала протест: вдруг сам выбор десерта подсказывает ход? Так у полдника появилось официальное время подачи — 19:15. Теперь представьте официанта, которому дали малиновый.
+Филиппины, 1978 год. Карпову приносят фиолетовый йогурт, и команда Корчного подаёт протест. Вдруг цвет подсказывает ход? Доказательств этому не нашли, а вот полдник действительно поставили в расписание на 19:15. Тут, блядь, даже полднику нужен адвокат.
 
 #Шахматы #Карпов #Корчной #АбсурднаяИстория #Shorts
 
 ## English
+
 **Did the Yogurt Know the Next Move?**
 
-At the 1978 world chess championship, a waiter brought Anatoly Karpov a glass of purple yogurt. Viktor Korchnoi’s camp raised the possibility of a coded message. No cheating was established. The snack, however, got an official time slot. Imagine being the waiter who picked strawberry.
+In game two of the 1978 world chess championship, a waiter brought Anatoly Karpov a glass of purple yogurt. Viktor Korchnoi’s team wondered whether the color could signal a move. Nobody proved it did, but dessert got an official time slot. Imagine being the lawyer representing the yogurt.
 
 #Chess #WeirdHistory #Karpov #Korchnoi #Shorts
 
-## Материалы
-Подлинные портреты Карпова и Корчного — Anefo, Nationaal Archief (CC0), снятые в Нидерландах. Сцены с официантом, диспетчером и допросом — авторские иллюстрации и шутки. Для позиции доски использована запись второй партии. Контур Филиппин — Natural Earth 1:50m, public domain. Ссылки, даты и права — в archive/SOURCES.md, archive/inventory.json и motion/SOURCES.md.
+Archive portraits and match references: archive/SOURCES.md. The lawyer, the buffet fork and the kefir on the runway are original visual jokes.

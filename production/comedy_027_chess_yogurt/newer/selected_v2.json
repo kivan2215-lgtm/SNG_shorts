@@ -1,0 +1,17 @@
+{
+ "2.2": "takes/retry02c.wav",
+ "0.0": "newer/b0_0_582.wav",
+ "0.1": "takes/retry01.wav",
+ "2.0": [
+  "proncheck/protest_first.wav",
+  "proncheck/protest_rest.wav"
+ ],
+ "3.0": [
+  "proncheck/waiter_first.wav",
+  "proncheck/waiter_rest.wav"
+ ],
+ "5.1": "takes/retry51.wav",
+ "1.2": "newer/b1_2_381.wav",
+ "3.1": "newer/b3_1_491.wav",
+ "4.2": "newer/b4_2_5431.wav"
+}

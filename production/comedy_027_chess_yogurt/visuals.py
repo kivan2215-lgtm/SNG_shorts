@@ -15,10 +15,11 @@ def txt(d,pt,s,sz,col='#f7eace',face='bold',an='la'):
     d.text(pt,s,fill=col,font=font(sz,face),anchor=an)
 ASSETS={k:'art/'+k for k in ('cup','server','team','protest','inspection','waiter','after','fridge')}
 ASSETS['hall']='art/after'
+ASSETS.update({k:'newart/'+k for k in ('lawyer','buffet','kefir')})
 ASSETS.update({k:'gags/'+k for k in ('phonefridge','wrongtray','spoon','insomnia','tower','camera','monitor','lemons','evidence_fridge','interrogation','expiry')})
 ASSETS.update({k:'inserts/'+k for k in ('dictionary','intercept','berry','queen','director','samples','viewer','coach','snack','berries_solo','landing')})
 ASSETS.update({'karpov':'archive/01_karpov_at_board','korchnoi':'archive/02_korchnoi_at_board','karpov_final':'archive/04_karpov_portrait'})
-DYNAMIC={'knight','signal','rule','score','ledger','map','coldcase','unread','live','game2'}
+DYNAMIC={'knight','signal','rule','score','ledger','map','coldcase','unread','live','game2','fork'}
 def sel(ru,a,b):return a if ru else b
 def ease(x):x=max(0,min(1,float(x)));return x*x*(3.-2*x)
 @lru_cache(None)
@@ -115,7 +116,74 @@ def live(t,ru):
     for x,y,dx,dy in [(67,360,50,50),(653,360,-50,50),(67,877,50,-50),(653,877,-50,-50)]:
         d.line((x+dx,y,x,y,x,y+dy),fill='#fff1dd',width=2)
     return base
+# A teaching position shown as a close crop, independent of the photographed match.
+FORK_FILES = "bcdefg"
+FORK_LEFT, FORK_TOP, FORK_CELL = 97, 332, 88
+
+def fork_xy(square):
+    file, rank = square
+    return (FORK_LEFT + (FORK_FILES.index(file) + .5) * FORK_CELL,
+            FORK_TOP + (8 - int(rank) + .5) * FORK_CELL)
+
+@lru_cache(None)
+def fork_board(ru):
+    image = paper((38, 59, 57)).copy()
+    d = ImageDraw.Draw(image)
+    txt(d, (71, 181), sel(ru, 'Коневая вилка', 'Knight fork'), 65, '#f6e8c5', 'serif')
+    d.rounded_rectangle((61, 294, 653, 826), 16, fill='#243331', outline='#d4ab75', width=3)
+    for row in range(5):
+        y = FORK_TOP + row * FORK_CELL
+        txt(d, (79, y+44), str(8-row), 18, '#e0c7a0', 'mono', 'mm')
+        for col in range(6):
+            x = FORK_LEFT + col * FORK_CELL
+            pale = (row+col) % 2 == 1  # b8 is dark
+            d.rectangle((x, y, x+87, y+87), fill='#d7cbaa' if pale else '#749488')
+            if row == 4:
+                txt(d, (x+44, 794), FORK_FILES[col], 19, '#e0c7a0', 'mono', 'mm')
+    return image
+
+@lru_cache(None)
+def fork_symbol_font():
+    return ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 77)
+
+def fork(t, ru):
+    image = fork_board(ru).copy()
+    d = ImageDraw.Draw(image, 'RGBA')
+    start, dest = fork_xy('e4'), fork_xy('d6')
+    jump = ease((t-.02)/.32)
+    flight = math.sin(math.pi*jump)
+    x = start[0]+(dest[0]-start[0])*jump
+    y = start[1]+(dest[1]-start[1])*jump-26*flight
+    targets = [('b7', '♜'), ('e8', '♚')]
+    trace = ease((t-.29)/.24)
+    for square, glyph in targets:
+        end = fork_xy(square)
+        if trace:
+            ax, ay = dest; bx, by = end
+            length = math.hypot(bx-ax, by-ay)
+            dx, dy = (bx-ax)/length, (by-ay)/length
+            endx, endy = ax+(length-31)*dx*trace, ay+(length-31)*dy*trace
+            tint = (125, 44, 62, round(58*trace))
+            d.rectangle((bx-43, by-43, bx+42, by+42), fill=tint)
+            d.rounded_rectangle((bx-40, by-40, bx+40, by+40), 12,
+                                outline=(147, 43, 65, round(255*trace)), width=5)
+            d.line((ax, ay, endx, endy), fill='#ffe7a5', width=10)
+            d.line((ax, ay, endx, endy), fill='#963e50', width=4)
+            if trace > .65:
+                d.polygon([(endx,endy), (endx-16*dx-8*dy,endy-16*dy+8*dx),
+                           (endx-16*dx+8*dy,endy-16*dy-8*dx)], fill='#963e50')
+        d.text(end, glyph, font=fork_symbol_font(), anchor='mm', fill='#233332',
+               stroke_width=1, stroke_fill='#f0d9a4')
+    d.ellipse((x-26, y+26+8*flight, x+26, y+33+8*flight), fill=(30,40,40,70))
+    d.text((x,y), '♞', font=fork_symbol_font(), anchor='mm',
+           fill='#fff2cc', stroke_width=2, stroke_fill='#354944')
+    if trace > .30:
+        txt(d, (360, 863), sel(ru, 'Шах королю, под ударом ладья', 'Check, with the rook under attack'),
+            32, '#f6e8c5', 'bold', 'ma')
+    return image
+
 def draw(key,t,ru):
+    if key=='fork':return fork(t,ru)
     if key=='knight':
         from knight_scene import frame
         return frame(t,ru)

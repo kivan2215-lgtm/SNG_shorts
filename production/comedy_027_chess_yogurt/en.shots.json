@@ -88,118 +88,125 @@
     "key": "coldcase",
     "anchor": "No cheating",
     "block": 2,
-    "end": 24.98
+    "end": 23.68
   },
   {
-    "start": 24.98,
-    "key": "evidence_fridge",
-    "anchor": "this shit",
+    "start": 23.68,
+    "key": "lawyer",
+    "anchor": "Get this poor",
     "block": 2,
-    "end": 26.380000000000003
+    "end": 25.95
   },
   {
-    "start": 26.380000000000003,
+    "start": 25.95,
     "key": "interrogation",
     "anchor": "Try interrogating",
     "block": 2,
-    "end": 28.4
+    "end": 27.93
   },
   {
-    "start": 28.4,
+    "start": 27.93,
     "key": "expiry",
     "anchor": "His alibi",
     "block": 2,
-    "end": 30.44
+    "end": 29.97
   },
   {
-    "start": 30.44,
+    "start": 29.97,
     "key": "dictionary",
     "anchor": "",
     "block": 3,
-    "end": 32.84
+    "end": 32.07
   },
   {
-    "start": 32.84,
+    "start": 32.07,
     "key": "intercept",
-    "anchor": "intercepting",
+    "anchor": "just to intercept",
     "block": 3,
-    "end": 34.78
+    "end": 33.67
   },
   {
-    "start": 34.78,
-    "key": "berry",
-    "anchor": "the bastard's",
-    "block": 3,
-    "end": 36.230000000000004
-  },
-  {
-    "start": 36.230000000000004,
+    "start": 33.67,
     "key": "berries_solo",
-    "anchor": "Who's fucking",
+    "anchor": "in blueberry",
     "block": 3,
-    "end": 38.21
+    "end": 34.56
   },
   {
-    "start": 38.21,
+    "start": 34.56,
+    "key": "fork",
+    "anchor": "You spend an hour",
+    "block": 3,
+    "end": 36.8
+  },
+  {
+    "start": 36.8,
+    "key": "buffet",
+    "anchor": "The fork's at",
+    "block": 3,
+    "end": 38.7
+  },
+  {
+    "start": 38.7,
     "key": "rule",
     "anchor": "",
     "block": 4,
-    "end": 41.86
+    "end": 42.35
   },
   {
-    "start": 41.86,
+    "start": 42.35,
     "key": "inspection",
     "anchor": "Tell the chief",
     "block": 4,
-    "end": 44.05
+    "end": 44.45
   },
   {
-    "start": 44.05,
-    "key": "queen",
-    "anchor": "Sacrifice your",
+    "start": 44.45,
+    "key": "tower",
+    "anchor": "It's air traffic",
     "block": 4,
-    "end": 46.01
+    "end": 46.84
   },
   {
-    "start": 46.01,
-    "key": "samples",
-    "anchor": "For strawberry",
+    "start": 46.84,
+    "key": "kefir",
+    "anchor": "Who cleared the kefir",
     "block": 4,
-    "end": 48.65
+    "end": 49.540000000000006
   },
   {
-    "start": 48.65,
+    "start": 49.540000000000006,
     "key": "karpov_final",
     "anchor": "",
     "block": 5,
-    "end": 49.97
+    "end": 50.86000000000001
   },
   {
-    "start": 49.97,
+    "start": 50.86000000000001,
     "key": "score",
     "anchor": "after thirty-two",
     "block": 5,
-    "end": 51.39
+    "end": 52.28000000000001
   },
   {
-    "start": 51.39,
+    "start": 52.28000000000001,
     "key": "viewer",
     "anchor": "I'd watch",
     "block": 5,
-    "end": 53.269999999999996
+    "end": 54.160000000000004
   },
   {
-    "start": 53.269999999999996,
+    "start": 54.160000000000004,
     "key": "director",
     "anchor": "one TV director",
     "block": 5,
-    "end": 54.89
+    "end": 55.78000000000001
   },
   {
-    "start": 54.89,
+    "start": 55.78000000000001,
     "key": "live",
     "anchor": "cut to",
     "block": 5,
-    "end": 56.31
+    "end": 57.2
   }
 ]

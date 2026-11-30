@@ -10,6 +10,14 @@ anchors=json.loads((source/'anchors.json').read_text())
 blocks=[]
 reports=[]
 for i,(text,words) in enumerate(zip(Path('ru.txt').read_text().strip().split('\n\n'),anchors)):
+    if i==5:
+        # This block's approved words and performance were not revised.
+        import shutil
+        old=Path('/workspace/yog27')
+        temp=Path(f'ru{i}.part.wav');shutil.copyfile(old/f'ru{i}.wav',temp);temp.replace(f'ru{i}.wav')
+        blocks.append(json.loads((old/'ru.json').read_text())[i])
+        reports.append(json.loads((old/'proncheck/pauses.json').read_text())[i])
+        continue
     sr,raw=wavfile.read(source/f'ru{i}.wav')
     x=raw.astype(float)/32768.
     envelope=np.sqrt(np.maximum(0,uniform_filter1d(x*x,round(.012*sr))))
@@ -32,7 +40,7 @@ for i,(text,words) in enumerate(zip(Path('ru.txt').read_text().strip().split('\n
     def key(word):return ''.join(re.findall('[а-яё]+',word.lower()))
     for j,word in enumerate(words):
         if j==0 or word is None:continue
-        if key(word['word']) not in {'блядь','нахуй','сука','нихуя','хуй','хуйню','охуенный'}:continue
+        if key(word['word']) not in {'блядь','нахуй','сука','нихуя','хуй','хуйню','хуя','пиздец','охуенный'}:continue
         past=next((w for w in reversed(words[:j]) if w),None)
         if not past:continue
         left=max(0,round((past['last']-.012)*sr))
