@@ -1,0 +1,32 @@
+{
+  "ru": {
+    "size": 11474164,
+    "sha256": "eba2b8a33e4d475cac1a7389c83a243b59718fd103af6777ad8e57af09ffd6f9",
+    "frames": 2326,
+    "seconds": 77.533333,
+    "cuts": 35,
+    "captions": 59,
+    "full_frame_black_or_gap_over_740ms": [],
+    "subtitle_min_max_seconds": [
+      0.6,
+      2.112
+    ],
+    "final_gift_at": 72.55,
+    "faststart": true
+  },
+  "en": {
+    "size": 11238747,
+    "sha256": "eb92a6d74a7454b75e981105b0dd9bfbf4ec1ee569ff9261f2df4aec0f0868f0",
+    "frames": 2133,
+    "seconds": 71.1,
+    "cuts": 35,
+    "captions": 62,
+    "full_frame_black_or_gap_over_740ms": [],
+    "subtitle_min_max_seconds": [
+      0.46,
+      1.997
+    ],
+    "final_gift_at": 65.962,
+    "faststart": true
+  }
+}
