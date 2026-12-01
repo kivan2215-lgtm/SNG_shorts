@@ -1,0 +1,26 @@
+{
+  "ru": {
+    "file": "SNG_COMEDY_029_BOTH_GOALS_RU.mp4",
+    "bytes": 11431691,
+    "sha256": "f9592efdc02338fe2e141922694f3f89f6a59bec728727afe88e60fa06045413",
+    "runtime": 87.333333,
+    "shots": 37,
+    "subtitle_groups": 63,
+    "min_caption_seconds": 0.58,
+    "max_caption_seconds": 2.549,
+    "image_black_frames_or_silence_over_700ms": [],
+    "mp4_faststart": true
+  },
+  "en": {
+    "file": "SNG_COMEDY_029_BOTH_GOALS_EN.mp4",
+    "bytes": 11349866,
+    "sha256": "701b348b299e1f550ed8847c0e932c988ead2277757ebf3275106f8afc880bf8",
+    "runtime": 74.066667,
+    "shots": 38,
+    "subtitle_groups": 63,
+    "min_caption_seconds": 0.49,
+    "max_caption_seconds": 2.291,
+    "image_black_frames_or_silence_over_700ms": [],
+    "mp4_faststart": true
+  }
+}

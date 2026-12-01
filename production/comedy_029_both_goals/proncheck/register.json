@@ -1,0 +1,38 @@
+[
+  {
+    "block": 0,
+    "seconds": 12.976,
+    "median_pitch_hz": 230.7,
+    "active_dbfs": -16.42
+  },
+  {
+    "block": 1,
+    "seconds": 14.91,
+    "median_pitch_hz": 208.5,
+    "active_dbfs": -17.05
+  },
+  {
+    "block": 2,
+    "seconds": 12.0,
+    "median_pitch_hz": 213.0,
+    "active_dbfs": -17.01
+  },
+  {
+    "block": 3,
+    "seconds": 10.656,
+    "median_pitch_hz": 230.5,
+    "active_dbfs": -16.45
+  },
+  {
+    "block": 4,
+    "seconds": 16.609,
+    "median_pitch_hz": 252.6,
+    "active_dbfs": -17.26
+  },
+  {
+    "block": 5,
+    "seconds": 20.108,
+    "median_pitch_hz": 202.9,
+    "active_dbfs": -16.87
+  }
+]

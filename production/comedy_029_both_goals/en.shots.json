@@ -1,0 +1,292 @@
+[
+  {
+    "start": 0.0,
+    "key": "opening",
+    "anchor": "",
+    "block": 0,
+    "end": 0.9156659999999999
+  },
+  {
+    "start": 0.9156659999999999,
+    "key": "applause",
+    "anchor": "That's great",
+    "block": 0,
+    "end": 2.455083
+  },
+  {
+    "start": 2.455083,
+    "key": "fan",
+    "anchor": "Imagine you've",
+    "block": 0,
+    "end": 4.480208
+  },
+  {
+    "start": 4.480208,
+    "key": "hookshot",
+    "anchor": "Their defender",
+    "block": 0,
+    "end": 7.004708000000001
+  },
+  {
+    "start": 7.004708000000001,
+    "key": "debt",
+    "anchor": "like the man",
+    "block": 0,
+    "end": 8.25
+  },
+  {
+    "start": 8.25,
+    "key": "drops",
+    "anchor": "Put the",
+    "block": 0,
+    "end": 9.65
+  },
+  {
+    "start": 9.65,
+    "key": "slip",
+    "anchor": "You'll need",
+    "block": 0,
+    "end": 10.97
+  },
+  {
+    "start": 10.97,
+    "key": "venue",
+    "anchor": "",
+    "block": 1,
+    "end": 12.638708000000001
+  },
+  {
+    "start": 12.638708000000001,
+    "key": "map",
+    "anchor": "Barbados need",
+    "block": 1,
+    "beats": [
+      14.293125
+    ],
+    "fractions": [
+      0.7
+    ],
+    "end": 15.300083
+  },
+  {
+    "start": 15.300083,
+    "key": "up",
+    "anchor": "They're two",
+    "block": 1,
+    "end": 16.268041
+  },
+  {
+    "start": 16.268041,
+    "key": "concede",
+    "anchor": "Grenada score",
+    "block": 1,
+    "end": 17.199416
+  },
+  {
+    "start": 17.199416,
+    "key": "score83",
+    "anchor": "the eighty-third",
+    "block": 1,
+    "end": 19.168541
+  },
+  {
+    "start": 19.168541,
+    "key": "eliminate",
+    "anchor": "Congratulations",
+    "block": 1,
+    "end": 21.676083
+  },
+  {
+    "start": 21.676083,
+    "key": "fineprint",
+    "anchor": "Should've",
+    "block": 1,
+    "end": 23.740000000000002
+  },
+  {
+    "start": 23.740000000000002,
+    "key": "bar",
+    "anchor": "",
+    "block": 2,
+    "end": 25.529000000000003
+  },
+  {
+    "start": 25.529000000000003,
+    "key": "rule",
+    "anchor": "In extra",
+    "block": 2,
+    "beats": [
+      27.538833000000004
+    ],
+    "fractions": [
+      0.61
+    ],
+    "end": 28.489000000000004
+  },
+  {
+    "start": 28.489000000000004,
+    "key": "boot",
+    "anchor": "One goal",
+    "block": 2,
+    "end": 29.873833
+  },
+  {
+    "start": 29.873833,
+    "key": "till",
+    "anchor": "one on",
+    "block": 2,
+    "end": 31.884416
+  },
+  {
+    "start": 31.884416,
+    "key": "drawticket",
+    "anchor": "Cover charge",
+    "block": 2,
+    "end": 33.71
+  },
+  {
+    "start": 33.71,
+    "key": "plot",
+    "anchor": "",
+    "block": 3,
+    "end": 34.94775
+  },
+  {
+    "start": 34.94775,
+    "key": "owngoal",
+    "anchor": "on themselves",
+    "block": 3,
+    "end": 36.668541
+  },
+  {
+    "start": 36.668541,
+    "key": "referee",
+    "anchor": "Try filling",
+    "block": 3,
+    "end": 38.77
+  },
+  {
+    "start": 38.77,
+    "key": "report",
+    "anchor": "Who did",
+    "block": 3,
+    "beats": [
+      40.17
+    ],
+    "fractions": [
+      0.52
+    ],
+    "end": 41.871375
+  },
+  {
+    "start": 41.871375,
+    "key": "report3",
+    "anchor": "Who's absolutely",
+    "block": 3,
+    "beats": [
+      43.93
+    ],
+    "fractions": [
+      0.64
+    ],
+    "end": 44.870000000000005
+  },
+  {
+    "start": 44.870000000000005,
+    "key": "calculator",
+    "anchor": "",
+    "block": 4,
+    "end": 46.93766600000001
+  },
+  {
+    "start": 46.93766600000001,
+    "key": "toleft",
+    "anchor": "Score at one",
+    "block": 4,
+    "end": 48.821166000000005
+  },
+  {
+    "start": 48.821166000000005,
+    "key": "toright",
+    "anchor": "Score at the",
+    "block": 4,
+    "end": 51.765375000000006
+  },
+  {
+    "start": 51.765375000000006,
+    "key": "twoways",
+    "anchor": "A striker's",
+    "block": 4,
+    "end": 53.256750000000004
+  },
+  {
+    "start": 53.256750000000004,
+    "key": "spin",
+    "anchor": "Turn your",
+    "block": 4,
+    "end": 56.410000000000004
+  },
+  {
+    "start": 56.410000000000004,
+    "key": "defend",
+    "anchor": "",
+    "block": 5,
+    "end": 58.915291
+  },
+  {
+    "start": 58.915291,
+    "key": "coach",
+    "anchor": "Imagine the",
+    "block": 5,
+    "end": 61.383833
+  },
+  {
+    "start": 61.383833,
+    "key": "save",
+    "anchor": "bail out",
+    "block": 5,
+    "end": 62.579125000000005
+  },
+  {
+    "start": 62.579125000000005,
+    "key": "thumb",
+    "anchor": "Oh right",
+    "block": 5,
+    "end": 64.62754100000001
+  },
+  {
+    "start": 64.62754100000001,
+    "key": "whistle",
+    "anchor": "They hold",
+    "block": 5,
+    "end": 65.6555
+  },
+  {
+    "start": 65.6555,
+    "key": "winner",
+    "anchor": "In extra",
+    "block": 5,
+    "end": 67.776375
+  },
+  {
+    "start": 67.776375,
+    "key": "finalscore",
+    "anchor": "Official score",
+    "block": 5,
+    "end": 69.541875
+  },
+  {
+    "start": 69.541875,
+    "key": "tally",
+    "anchor": "The ball hit",
+    "block": 5,
+    "end": 72.600875
+  },
+  {
+    "start": 72.600875,
+    "key": "accountant",
+    "anchor": "came from",
+    "block": 5,
+    "end": 74.08000000000001
+  }
+]

@@ -1,0 +1,13 @@
+# Barbados – Grenada, 27 January 1994
+
+The match was a final group qualifier for the Caribbean Cup at the Barbados National Stadium in Saint Michael. Barbados needed a two-goal win to advance. They led 2–0, conceded with seven minutes of regulation left and deliberately conceded an own goal with three minutes to play. A draw forced extra time. Grenada could then qualify by scoring at either end **before** extra time. Barbados defended both goals and won by scoring in extra time. The two-goal margin in the group standings followed the special rule. [The Guardian, The Knowledge, 25 May 2011](https://www.theguardian.com/football/2011/may/25/the-greatest-runners-up-ever)
+
+RSSSF records the actual goals as 3–2 with an asterisk. Its table records extra-time sudden-death goals twice in the goals-for and goals-against columns. The resulting tally conventionally reported for this match is 4–2. The film uses two separate figures for the five goals on the pitch and the six credited by that rule. [1994 Caribbean Cup group results and rule](https://www.rsssf.org/tabless/shell-car94.html) · [Match chronology and contemporary references](https://en.wikipedia.org/wiki/Barbados_4%E2%80%932_Grenada)
+
+## Picture credits
+
+The photograph of the ground is **Barbados National Stadium Pitch** by xrevbc, 20 April 2022. It is presented with its own capture date in a separate venue insert. Scaled to fit the layout. This photographic component and adaptations of it are available under CC BY-SA 4.0. The adjacent map and subtitles are distinct elements. [Commons file, original resolution and contributor](https://commons.wikimedia.org/wiki/File:Barbados_National_Stadium_Pitch.jpg) · [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+Island coastlines are excerpted from Natural Earth 1:10m Admin 0 polygon data, public domain. The diagram and all its type, colours, markers, animation and labels were drawn for this episode. [Natural Earth data](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_admin_0_countries.geojson) · [Terms of use](https://www.naturalearthdata.com/about/terms-of-use/)
+
+The match-day portraits, fan, match forms, bookmaker's slip, loyalty till and accountant are original dramatizations or visual jokes. Dress colours identify teams consistently on the diagrams. Exact plays, money wagers, their participants' gestures and the imaginary coach's dialogue are editorial inventions. Pictures of the 1994 action are staged illustrations. The two alternative goals after 2–2 are hypothetical scenarios, not goals that were scored. Music, the soft whistle and register accents were synthesized for this episode.
