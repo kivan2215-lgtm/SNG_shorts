@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Sub,Open Sans,67,&H00FFFFFF,&H00FFFFFF,&H00141A20,&H800B1520,-1,0,0,0,100,100,0,0,1,5,1.5,2,88,108,373,1
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.05,0:00:01.27,Sub,,0,0,0,,A widow's {\c&H0077D8FF&}pension{\c&H00FFFFFF&} claim
+Dialogue: 0,0:00:01.27,0:00:01.73,Sub,,0,0,0,,came from
+Dialogue: 0,0:00:01.73,0:00:02.70,Sub,,0,0,0,,her {\c&H0077D8FF&}dead{\c&H00FFFFFF&} husband.
+Dialogue: 0,0:00:02.70,0:00:03.92,Sub,,0,0,0,,In fucking {\c&H0077D8FF&}person.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:03.92,0:00:05.30,Sub,,0,0,0,,He could've\Nattached himself
+Dialogue: 0,0:00:05.30,0:00:06.54,Sub,,0,0,0,,as supporting evidence.
+Dialogue: 0,0:00:06.54,0:00:07.41,Sub,,0,0,0,,Good luck finding
+Dialogue: 0,0:00:07.41,0:00:08.87,Sub,,0,0,0,,a paper {\c&H0077D8FF&}clip{\c&H00FFFFFF&} that size.
+Dialogue: 0,0:00:09.02,0:00:09.80,Sub,,0,0,0,,In India,
+Dialogue: 0,0:00:09.80,0:00:10.83,Sub,,0,0,0,,Lal Bihari needed
+Dialogue: 0,0:00:10.83,0:00:12.18,Sub,,0,0,0,,paperwork for a loan.
+Dialogue: 0,0:00:12.18,0:00:13.11,Sub,,0,0,0,,The land register
+Dialogue: 0,0:00:13.11,0:00:13.74,Sub,,0,0,0,,had him {\c&H0077D8FF&}dead{\c&H00FFFFFF&}
+Dialogue: 0,0:00:13.74,0:00:15.44,Sub,,0,0,0,,as of nineteen\Nseventy-six.
+Dialogue: 0,0:00:15.44,0:00:17.02,Sub,,0,0,0,,His {\c&H0077D8FF&}uncle{\c&H00FFFFFF&} had the land.
+Dialogue: 0,0:00:17.02,0:00:18.82,Sub,,0,0,0,,What a thoughtful\Nfucking family.
+Dialogue: 0,0:00:18.82,0:00:20.11,Sub,,0,0,0,,They settled\Nthe {\c&H0077D8FF&}inheritance{\c&H00FFFFFF&}
+Dialogue: 0,0:00:20.11,0:00:20.86,Sub,,0,0,0,,while the deceased
+Dialogue: 0,0:00:20.86,0:00:22.07,Sub,,0,0,0,,was out running errands.
+Dialogue: 0,0:00:22.22,0:00:24.22,Sub,,0,0,0,,Bihari staged\Nhis own {\c&H0077D8FF&}funeral.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:24.22,0:00:25.26,Sub,,0,0,0,,You finally find out
+Dialogue: 0,0:00:25.26,0:00:26.24,Sub,,0,0,0,,which cheap bastard
+Dialogue: 0,0:00:26.24,0:00:27.32,Sub,,0,0,0,,skipped the {\c&H0077D8FF&}flowers.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:27.32,0:00:28.24,Sub,,0,0,0,,He signed letters
+Dialogue: 0,0:00:28.24,0:00:29.49,Sub,,0,0,0,,“the late Lal Bihari.”
+Dialogue: 0,0:00:29.49,0:00:31.45,Sub,,0,0,0,,Imagine delivering\Nthe reply.
+Dialogue: 0,0:00:31.45,0:00:32.47,Sub,,0,0,0,,Does the post office
+Dialogue: 0,0:00:32.47,0:00:33.66,Sub,,0,0,0,,issue a fucking {\c&H0077D8FF&}shovel?{\c&H00FFFFFF&}
+Dialogue: 0,0:00:33.81,0:00:34.81,Sub,,0,0,0,,That's the genius
+Dialogue: 0,0:00:34.81,0:00:35.69,Sub,,0,0,0,,of the {\c&H0077D8FF&}pension.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:35.69,0:00:36.59,Sub,,0,0,0,,Either I'm {\c&H0077D8FF&}alive{\c&H00FFFFFF&}
+Dialogue: 0,0:00:36.59,0:00:37.74,Sub,,0,0,0,,or you {\c&H0077D8FF&}pay{\c&H00FFFFFF&} my wife.
+Dialogue: 0,0:00:37.74,0:00:39.40,Sub,,0,0,0,,Congratulations,\Ndeath now
+Dialogue: 0,0:00:39.40,0:00:40.53,Sub,,0,0,0,,has a {\c&H0077D8FF&}monthly{\c&H00FFFFFF&} plan.
+Dialogue: 0,0:00:40.53,0:00:41.37,Sub,,0,0,0,,He even tried
+Dialogue: 0,0:00:41.37,0:00:42.58,Sub,,0,0,0,,running for {\c&H0077D8FF&}parliament.{\c&H00FFFFFF&}
+Dialogue: 0,0:00:42.58,0:00:43.92,Sub,,0,0,0,,Other candidates\Npromised
+Dialogue: 0,0:00:43.92,0:00:44.76,Sub,,0,0,0,,a better life.
+Dialogue: 0,0:00:44.76,0:00:45.54,Sub,,0,0,0,,He'd settle for
+Dialogue: 0,0:00:45.54,0:00:46.44,Sub,,0,0,0,,the free trial.
+Dialogue: 0,0:00:46.59,0:00:47.54,Sub,,0,0,0,,He found more people
+Dialogue: 0,0:00:47.54,0:00:48.35,Sub,,0,0,0,,{\c&H0077D8FF&}dead{\c&H00FFFFFF&} on paper
+Dialogue: 0,0:00:48.35,0:00:49.71,Sub,,0,0,0,,and started\Nthe {\c&H0077D8FF&}Association{\c&H00FFFFFF&}
+Dialogue: 0,0:00:49.71,0:00:50.60,Sub,,0,0,0,,of {\c&H0077D8FF&}Dead{\c&H00FFFFFF&} People.
+Dialogue: 0,0:00:50.60,0:00:52.22,Sub,,0,0,0,,Imagine the\Njob interview.
+Dialogue: 0,0:00:52.22,0:00:53.49,Sub,,0,0,0,,Biggest red flag?
+Dialogue: 0,0:00:53.49,0:00:54.81,Sub,,0,0,0,,The bastard showed up.
+Dialogue: 0,0:00:54.81,0:00:56.20,Sub,,0,0,0,,First order of business,
+Dialogue: 0,0:00:56.20,0:00:56.98,Sub,,0,0,0,,a show of {\c&H0077D8FF&}hands{\c&H00FFFFFF&}
+Dialogue: 0,0:00:56.98,0:00:57.63,Sub,,0,0,0,,from everyone
+Dialogue: 0,0:00:57.63,0:00:58.44,Sub,,0,0,0,,who isn't here.
+Dialogue: 0,0:00:58.59,0:00:59.79,Sub,,0,0,0,,In nineteen ninety-four
+Dialogue: 0,0:00:59.79,0:01:00.59,Sub,,0,0,0,,he got his life
+Dialogue: 0,0:01:00.59,0:01:01.54,Sub,,0,0,0,,and his land {\c&H0077D8FF&}back.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:01.54,0:01:03.24,Sub,,0,0,0,,His {\c&H0077D8FF&}uncle{\c&H00FFFFFF&} asked\Nforgiveness.
+Dialogue: 0,0:01:03.24,0:01:04.48,Sub,,0,0,0,,Bihari told a reporter
+Dialogue: 0,0:01:04.48,0:01:05.25,Sub,,0,0,0,,he gave the land
+Dialogue: 0,0:01:05.25,0:01:05.96,Sub,,0,0,0,,straight {\c&H0077D8FF&}back{\c&H00FFFFFF&} to
+Dialogue: 0,0:01:05.96,0:01:07.01,Sub,,0,0,0,,that very {\c&H0077D8FF&}uncle.{\c&H00FFFFFF&}
+Dialogue: 0,0:01:07.01,0:01:08.45,Sub,,0,0,0,,{\c&H0077D8FF&}Eighteen{\c&H00FFFFFF&} fucking years.
+Dialogue: 0,0:01:08.45,0:01:09.81,Sub,,0,0,0,,{\c&H0077D8FF&}Uncle,{\c&H00FFFFFF&} did you ever think
+Dialogue: 0,0:01:09.81,0:01:10.69,Sub,,0,0,0,,to just {\c&H0077D8FF&}ask?{\c&H00FFFFFF&}

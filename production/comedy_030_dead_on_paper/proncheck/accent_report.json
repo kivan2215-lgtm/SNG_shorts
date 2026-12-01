@@ -1,0 +1,1714 @@
+[
+  {
+    "block": 0,
+    "word": "Пенсию",
+    "index": 0,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.520092394145962,
+      0.25477848524356406,
+      -1.6017132519074588e-16
+    ]
+  },
+  {
+    "block": 0,
+    "word": "вдовы",
+    "index": 2,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -2.9,
+      1.26
+    ],
+    "after_db_st": [
+      -0.83,
+      1.4
+    ],
+    "guide_db_st": [
+      -2.44,
+      2.87
+    ],
+    "duration_ratio_before_after_guide": [
+      1.0,
+      1.14,
+      1.14
+    ],
+    "duration_scale": 1.194,
+    "relative_gain_db": 1.19,
+    "target_hz_change_st": 0.22
+  },
+  {
+    "block": 0,
+    "word": "попросил",
+    "index": 3,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.569694891110231,
+      0.010364526622399952,
+      -0.22239242133644557
+    ]
+  },
+  {
+    "block": 0,
+    "word": "покойный",
+    "index": 5,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.2589510040092122,
+      0.42567463647805803,
+      4.4847971053408774e-15
+    ]
+  },
+  {
+    "block": 0,
+    "word": "Лично,",
+    "index": 7,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.509202185925977,
+      1.9646452389868205,
+      0.2223924213364494
+    ]
+  },
+  {
+    "block": 0,
+    "word": "заявлению",
+    "index": 10,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.0898030196970598,
+      1.0068837480220338,
+      -0.09310940439148284
+    ]
+  },
+  {
+    "block": 0,
+    "word": "приложить",
+    "index": 13,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.6298459997487722,
+      3.476885427849014,
+      0.2223924213364524
+    ]
+  },
+  {
+    "block": 0,
+    "word": "самого",
+    "index": 14,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.8789145303779833,
+      -0.898852639437415,
+      -0.22239242133645923
+    ]
+  },
+  {
+    "block": 0,
+    "word": "такую",
+    "index": 19,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.2760839368747714,
+      1.2264555156889487,
+      -0.36257007938470287
+    ]
+  },
+  {
+    "block": 0,
+    "word": "охуенную",
+    "index": 20,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.1664364667230238,
+      -0.2164911569110844,
+      0.15200309344504428
+    ]
+  },
+  {
+    "block": 0,
+    "word": "скрепку?",
+    "index": 21,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      12.732211654981562,
+      11.638702889125442,
+      0.19264507794240618
+    ]
+  },
+  {
+    "block": 1,
+    "word": "Индии",
+    "index": 1,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.8630170714321856,
+      0.2099811163704562,
+      -0.5849625007211553
+    ]
+  },
+  {
+    "block": 1,
+    "word": "Бихари",
+    "index": 3,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -0.36,
+      0.58
+    ],
+    "after_db_st": [
+      0.54,
+      0.7
+    ],
+    "guide_db_st": [
+      1.33,
+      0.48
+    ],
+    "duration_ratio_before_after_guide": [
+      1.29,
+      1.34,
+      1.12
+    ],
+    "duration_scale": 1.058,
+    "relative_gain_db": 0.6,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 1,
+    "word": "собирал",
+    "index": 4,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.0815981196895592,
+      0.5889296231593475,
+      0.22239242133644116
+    ]
+  },
+  {
+    "block": 1,
+    "word": "бумаги",
+    "index": 5,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.9914357855538043,
+      -0.3369642015027869,
+      0.5145731728297593
+    ]
+  },
+  {
+    "block": 1,
+    "word": "банка.",
+    "index": 7,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      6.064062379162047,
+      13.004839396003547,
+      0.1699250014423135
+    ]
+  },
+  {
+    "block": 1,
+    "word": "узнал,",
+    "index": 9,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.7802681236773417,
+      3.862719956882258,
+      -0.8479969065549557
+    ]
+  },
+  {
+    "block": 1,
+    "word": "документам",
+    "index": 12,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.2584308236517412,
+      0.44335982638556654,
+      0.2223924213364524
+    ]
+  },
+  {
+    "block": 1,
+    "word": "умер",
+    "index": 13,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.617494736658733,
+      0.27297342513217426,
+      0.847996906554943
+    ]
+  },
+  {
+    "block": 1,
+    "word": "семьдесят",
+    "index": 15,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      4.1151861752482315,
+      -3.0261913536377936,
+      0.41503749927884376
+    ]
+  },
+  {
+    "block": 1,
+    "word": "шестом.",
+    "index": 16,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.22184421455200365,
+      -2.4240163622740463,
+      0.5145731728297536
+    ]
+  },
+  {
+    "block": 1,
+    "word": "Земля",
+    "index": 17,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.6539887037965268,
+      2.5798444581574915,
+      0.1926450779423944
+    ]
+  },
+  {
+    "block": 1,
+    "word": "досталась",
+    "index": 18,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.5737810827529852,
+      0.5305449336426025,
+      -0.3625700793847002
+    ]
+  },
+  {
+    "block": 1,
+    "word": "дяде.",
+    "index": 19,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      10.778440344209308,
+      11.894540363942086,
+      0.7004397181411028
+    ]
+  },
+  {
+    "block": 1,
+    "word": "Охуеть",
+    "index": 20,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -3.87,
+      -0.92
+    ],
+    "after_db_st": [
+      -2.26,
+      -0.0
+    ],
+    "guide_db_st": [
+      2.38,
+      2.37
+    ],
+    "duration_ratio_before_after_guide": [
+      0.82,
+      0.87,
+      1.0
+    ],
+    "duration_scale": 1.143,
+    "relative_gain_db": 1.83,
+    "target_hz_change_st": 0.85
+  },
+  {
+    "block": 1,
+    "word": "скорость",
+    "index": 21,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.1808047842308014,
+      0.2863627069590562,
+      0.24100809950381097
+    ]
+  },
+  {
+    "block": 1,
+    "word": "обслуживания.",
+    "index": 22,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.374022291681964,
+      -0.022972254511419387,
+      0.09310940439147575
+    ]
+  },
+  {
+    "block": 1,
+    "word": "Наследство",
+    "index": 23,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -2.51,
+      0.66
+    ],
+    "after_db_st": [
+      -1.56,
+      1.07
+    ],
+    "guide_db_st": [
+      0.56,
+      1.24
+    ],
+    "duration_ratio_before_after_guide": [
+      0.48,
+      0.55,
+      0.55
+    ],
+    "duration_scale": 1.224,
+    "relative_gain_db": 1.06,
+    "target_hz_change_st": 0.24
+  },
+  {
+    "block": 1,
+    "word": "поделили,",
+    "index": 24,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.37243110332047813,
+      -0.6718808691963998,
+      -0.19264507794239133
+    ]
+  },
+  {
+    "block": 1,
+    "word": "покойник",
+    "index": 26,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.107851762052377,
+      -0.2616487166176663,
+      -0.32192809488735585
+    ]
+  },
+  {
+    "block": 1,
+    "word": "стоял",
+    "index": 27,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.6135829445923804,
+      0.8276360989967503,
+      0.137503523749956
+    ]
+  },
+  {
+    "block": 1,
+    "word": "очереди.",
+    "index": 29,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.1611129952714236,
+      -1.6047187357230095,
+      0.26303440583380233
+    ]
+  },
+  {
+    "block": 2,
+    "word": "Бихари",
+    "index": 0,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      2.57,
+      1.81
+    ],
+    "after_db_st": [
+      2.74,
+      1.98
+    ],
+    "guide_db_st": [
+      1.33,
+      0.48
+    ],
+    "duration_ratio_before_after_guide": [
+      1.57,
+      1.64,
+      1.12
+    ],
+    "duration_scale": 1.04,
+    "relative_gain_db": 0.13,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 2,
+    "word": "устроил",
+    "index": 1,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.4706769741051815,
+      0.06124877906756221,
+      -0.41503749927884337
+    ]
+  },
+  {
+    "block": 2,
+    "word": "собственные",
+    "index": 2,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.0396836749114406,
+      8.446803631082581,
+      9.61027951144475e-16
+    ]
+  },
+  {
+    "block": 2,
+    "word": "похороны.",
+    "index": 3,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -2.01,
+      -1.66
+    ],
+    "after_db_st": [
+      -0.11,
+      -0.67
+    ],
+    "guide_db_st": [
+      1.95,
+      2.88
+    ],
+    "duration_ratio_before_after_guide": [
+      0.94,
+      1.24,
+      1.25
+    ],
+    "duration_scale": 1.322,
+    "relative_gain_db": 1.23,
+    "target_hz_change_st": 0.56
+  },
+  {
+    "block": 2,
+    "word": "Удобно,",
+    "index": 4,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      3.547029017680055,
+      2.0514874769959537,
+      -0.3219280948873617
+    ]
+  },
+  {
+    "block": 2,
+    "word": "сука,",
+    "index": 5,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.2328670845568723,
+      -0.6069720763145043,
+      0.18057224564182592
+    ]
+  },
+  {
+    "block": 2,
+    "word": "сразу",
+    "index": 6,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.3246246641507398,
+      1.5484287440754607,
+      0.32192809488736335
+    ]
+  },
+  {
+    "block": 2,
+    "word": "видишь,",
+    "index": 7,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.5386733644116255,
+      1.177200376262109,
+      0.48542682717023067
+    ]
+  },
+  {
+    "block": 2,
+    "word": "зажал",
+    "index": 9,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.3086812532880927,
+      0.35658943307495405,
+      0.0
+    ]
+  },
+  {
+    "block": 2,
+    "word": "цветы.",
+    "index": 10,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -3.11,
+      -4.39
+    ],
+    "after_db_st": [
+      -0.79,
+      -2.26
+    ],
+    "guide_db_st": [
+      2.2,
+      0.8
+    ],
+    "duration_ratio_before_after_guide": [
+      0.87,
+      0.95,
+      0.94
+    ],
+    "duration_scale": 1.129,
+    "relative_gain_db": 1.57,
+    "target_hz_change_st": 1.16
+  },
+  {
+    "block": 2,
+    "word": "письма",
+    "index": 12,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -2.4007209576266266,
+      0.9119836366000934,
+      0.28010791919273464
+    ]
+  },
+  {
+    "block": 2,
+    "word": "подписывал",
+    "index": 13,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -2.120623597949951,
+      0.5570076099331687,
+      0.4694852833012262
+    ]
+  },
+  {
+    "block": 2,
+    "word": "«Покойный",
+    "index": 14,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.329573401283625,
+      1.5881781767006422,
+      -0.16992500144230885
+    ]
+  },
+  {
+    "block": 2,
+    "word": "Бихари».",
+    "index": 16,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      2.51,
+      0.79
+    ],
+    "after_db_st": [
+      2.75,
+      0.86
+    ],
+    "guide_db_st": [
+      1.33,
+      0.48
+    ],
+    "duration_ratio_before_after_guide": [
+      1.71,
+      1.76,
+      1.12
+    ],
+    "duration_scale": 1.04,
+    "relative_gain_db": 0.13,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 2,
+    "word": "Прикинь",
+    "index": 17,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.5602103108594498,
+      2.934856384271255,
+      -0.22239242133646314
+    ]
+  },
+  {
+    "block": 2,
+    "word": "обратный",
+    "index": 18,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.566525817235897,
+      1.0834443577949102,
+      -3.043255178624175e-15
+    ]
+  },
+  {
+    "block": 2,
+    "word": "адрес.",
+    "index": 19,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      7.085273475388412,
+      5.156645208311403,
+      0.24792751344358308
+    ]
+  },
+  {
+    "block": 2,
+    "word": "Почтальону",
+    "index": 20,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.7258254666674091,
+      0.1591247453685694,
+      -0.48542682717021235
+    ]
+  },
+  {
+    "block": 2,
+    "word": "теперь",
+    "index": 21,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      3.2299324362636312,
+      0.2579897402734411,
+      -0.5849625007211668
+    ]
+  },
+  {
+    "block": 2,
+    "word": "лопату",
+    "index": 24,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.566432695828798,
+      0.20445800373888454,
+      -0.16992500144231154
+    ]
+  },
+  {
+    "block": 2,
+    "word": "таскать?",
+    "index": 25,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.9880498679933805,
+      2.957482043172909,
+      1.409507661678557e-14
+    ]
+  },
+  {
+    "block": 3,
+    "word": "Отсюда",
+    "index": 0,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.8033060860189849,
+      2.5205330728092297,
+      0.0
+    ]
+  },
+  {
+    "block": 3,
+    "word": "пенсия",
+    "index": 2,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -2.770096644624026,
+      3.410574573050441,
+      0.16992500144231237
+    ]
+  },
+  {
+    "block": 3,
+    "word": "жены.",
+    "index": 4,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -4.96,
+      -3.81
+    ],
+    "after_db_st": [
+      -4.11,
+      -3.49
+    ],
+    "guide_db_st": [
+      -2.36,
+      -3.43
+    ],
+    "duration_ratio_before_after_guide": [
+      1.0,
+      1.07,
+      0.88
+    ],
+    "duration_scale": 1.089,
+    "relative_gain_db": 1.72,
+    "target_hz_change_st": 0.89
+  },
+  {
+    "block": 3,
+    "word": "Либо",
+    "index": 5,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.8440226785666098,
+      1.0647057262041084,
+      0.32192809488736335
+    ]
+  },
+  {
+    "block": 3,
+    "word": "либо",
+    "index": 8,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.1266995908754023,
+      1.7617826316689664,
+      0.19264507794239694
+    ]
+  },
+  {
+    "block": 3,
+    "word": "платите.",
+    "index": 9,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -0.35,
+      0.46
+    ],
+    "after_db_st": [
+      0.83,
+      0.76
+    ],
+    "guide_db_st": [
+      -8.01,
+      -1.4
+    ],
+    "duration_ratio_before_after_guide": [
+      1.33,
+      1.41,
+      1.13
+    ],
+    "duration_scale": 1.054,
+    "relative_gain_db": 0.48,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 3,
+    "word": "Превратил",
+    "index": 10,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.2234148574916404,
+      3.0659469906616192,
+      -0.11547721741993347
+    ]
+  },
+  {
+    "block": 3,
+    "word": "собственную",
+    "index": 11,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.553153107159563,
+      2.128761654663864,
+      -3.3635978290056673e-15
+    ]
+  },
+  {
+    "block": 3,
+    "word": "ебучую",
+    "index": 14,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.2768131753719967,
+      0.40822657534115686,
+      -0.5849625007211555
+    ]
+  },
+  {
+    "block": 3,
+    "word": "подписку.",
+    "index": 15,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -6.74,
+      -3.07
+    ],
+    "after_db_st": [
+      -5.87,
+      -2.44
+    ],
+    "guide_db_st": [
+      -5.67,
+      -2.28
+    ],
+    "duration_ratio_before_after_guide": [
+      1.08,
+      1.17,
+      1.14
+    ],
+    "duration_scale": 1.129,
+    "relative_gain_db": 1.84,
+    "target_hz_change_st": 0.72
+  },
+  {
+    "block": 3,
+    "word": "даже",
+    "index": 17,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      3.3464655798864094,
+      1.7838331667908203,
+      -3.3635978290056673e-15
+    ]
+  },
+  {
+    "block": 3,
+    "word": "попробовал",
+    "index": 18,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.181973753031171,
+      0.26988197103289613,
+      -0.3479233034202877
+    ]
+  },
+  {
+    "block": 3,
+    "word": "баллотироваться",
+    "index": 19,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -1.45,
+      0.43
+    ],
+    "after_db_st": [
+      0.22,
+      0.51
+    ],
+    "guide_db_st": [
+      -3.25,
+      0.33
+    ],
+    "duration_ratio_before_after_guide": [
+      0.86,
+      0.97,
+      0.78
+    ],
+    "duration_scale": 1.195,
+    "relative_gain_db": 0.79,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 3,
+    "word": "парламент.",
+    "index": 21,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -5.15,
+      -4.97
+    ],
+    "after_db_st": [
+      -5.2,
+      -3.85
+    ],
+    "guide_db_st": [
+      -3.1,
+      -2.47
+    ],
+    "duration_ratio_before_after_guide": [
+      0.91,
+      1.03,
+      1.17
+    ],
+    "duration_scale": 1.175,
+    "relative_gain_db": 1.77,
+    "target_hz_change_st": 1.15
+  },
+  {
+    "block": 3,
+    "word": "Другие",
+    "index": 22,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.503753162540189,
+      -0.4330007443502485,
+      -0.6280312226130285
+    ]
+  },
+  {
+    "block": 3,
+    "word": "обещают",
+    "index": 23,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.2535366491717941,
+      -0.818552373693161,
+      0.18057224564183044
+    ]
+  },
+  {
+    "block": 3,
+    "word": "получше.",
+    "index": 25,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.8472060479764956,
+      2.856143639497221,
+      -0.5849625007211303
+    ]
+  },
+  {
+    "block": 3,
+    "word": "Этому",
+    "index": 26,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.6293324461693715,
+      0.8412229746349231,
+      0.36257007938469965
+    ]
+  },
+  {
+    "block": 3,
+    "word": "базовую",
+    "index": 29,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.6567447914388129,
+      2.9321588724459113,
+      1.1532335413733658e-14
+    ]
+  },
+  {
+    "block": 3,
+    "word": "версию.",
+    "index": 30,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      7.3306207286200475,
+      5.88498688477521,
+      -3.043255178624175e-15
+    ]
+  },
+  {
+    "block": 4,
+    "word": "Нашлись",
+    "index": 0,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.9672112632110998,
+      -5.702292644506214,
+      -0.7369655941662064
+    ]
+  },
+  {
+    "block": 4,
+    "word": "другие",
+    "index": 2,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.6947789008197951,
+      -1.033834777729912,
+      -0.5145731728297575
+    ]
+  },
+  {
+    "block": 4,
+    "word": "люди,",
+    "index": 3,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.7272969351083169,
+      0.9203322228176232,
+      0.3625700793847076
+    ]
+  },
+  {
+    "block": 4,
+    "word": "бумагам.",
+    "index": 6,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -2.876654970047067,
+      -4.7764634930228915,
+      0.6214883767462726
+    ]
+  },
+  {
+    "block": 4,
+    "word": "Бихари",
+    "index": 7,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -1.47,
+      0.12
+    ],
+    "after_db_st": [
+      -0.22,
+      0.23
+    ],
+    "guide_db_st": [
+      1.33,
+      0.48
+    ],
+    "duration_ratio_before_after_guide": [
+      1.44,
+      1.54,
+      1.12
+    ],
+    "duration_scale": 1.071,
+    "relative_gain_db": 0.91,
+    "target_hz_change_st": 0.1
+  },
+  {
+    "block": 4,
+    "word": "основал",
+    "index": 8,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.502582362088825,
+      0.7984170875856115,
+      -0.20163386116964854
+    ]
+  },
+  {
+    "block": 4,
+    "word": "Ассоциацию",
+    "index": 9,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -1.18,
+      -2.07
+    ],
+    "after_db_st": [
+      -1.07,
+      -2.1
+    ],
+    "guide_db_st": [
+      0.65,
+      -1.45
+    ],
+    "duration_ratio_before_after_guide": [
+      1.25,
+      1.44,
+      1.73
+    ],
+    "duration_scale": 1.246,
+    "relative_gain_db": 0.71,
+    "target_hz_change_st": 0.26
+  },
+  {
+    "block": 4,
+    "word": "собеседование.",
+    "index": 12,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -0.27,
+      -0.29
+    ],
+    "after_db_st": [
+      0.67,
+      -0.17
+    ],
+    "guide_db_st": [
+      -1.31,
+      -4.21
+    ],
+    "duration_ratio_before_after_guide": [
+      1.0,
+      1.04,
+      1.0
+    ],
+    "duration_scale": 1.053,
+    "relative_gain_db": 0.46,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 4,
+    "word": "Главный",
+    "index": 13,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.0392514973791656,
+      1.2185711346955714,
+      1.1926450779423914
+    ]
+  },
+  {
+    "block": 4,
+    "word": "косяк",
+    "index": 14,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.06577651121052597,
+      -0.3932099827293253,
+      0.19264507794239133
+    ]
+  },
+  {
+    "block": 4,
+    "word": "кандидата?",
+    "index": 15,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.5300407053518619,
+      0.7331025542003274,
+      0.28950661719498866
+    ]
+  },
+  {
+    "block": 4,
+    "word": "спалился",
+    "index": 18,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -1.8482088754506591,
+      -0.38471092384725947,
+      -0.10691520391653225
+    ]
+  },
+  {
+    "block": 4,
+    "word": "нахуй.",
+    "index": 19,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      10.475416852543628,
+      6.681898591731496,
+      0.3410369178350598
+    ]
+  },
+  {
+    "block": 4,
+    "word": "собрании",
+    "index": 22,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.4367467634034288,
+      0.3275589313736459,
+      0.09953567355091199
+    ]
+  },
+  {
+    "block": 4,
+    "word": "Поднимите",
+    "index": 24,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -3.59,
+      0.25
+    ],
+    "after_db_st": [
+      -1.69,
+      0.62
+    ],
+    "guide_db_st": [
+      -0.24,
+      2.15
+    ],
+    "duration_ratio_before_after_guide": [
+      1.0,
+      1.13,
+      1.14
+    ],
+    "duration_scale": 1.201,
+    "relative_gain_db": 1.38,
+    "target_hz_change_st": 0.28
+  },
+  {
+    "block": 4,
+    "word": "руки,",
+    "index": 25,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.9285884335598151,
+      2.504767630307594,
+      0.547487795302497
+    ]
+  },
+  {
+    "block": 4,
+    "word": "отсутствует!",
+    "index": 27,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.2163215384445092,
+      -0.2695760141581139,
+      -0.6780719051126184
+    ]
+  },
+  {
+    "block": 5,
+    "word": "девяносто",
+    "index": 1,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.7366538678299683,
+      -0.8343246417405112,
+      -0.22239242133644688
+    ]
+  },
+  {
+    "block": 5,
+    "word": "Бихари",
+    "index": 3,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      1.12,
+      1.12
+    ],
+    "after_db_st": [
+      1.56,
+      1.22
+    ],
+    "guide_db_st": [
+      1.33,
+      0.48
+    ],
+    "duration_ratio_before_after_guide": [
+      1.43,
+      1.47,
+      1.12
+    ],
+    "duration_scale": 1.043,
+    "relative_gain_db": 0.19,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 5,
+    "word": "признали",
+    "index": 4,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.08681246851618951,
+      0.8408200506551552,
+      -0.22239242133645323
+    ]
+  },
+  {
+    "block": 5,
+    "word": "живым",
+    "index": 5,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      0.9223383617710468,
+      1.1187329982199625,
+      0.22239242133644802
+    ]
+  },
+  {
+    "block": 5,
+    "word": "вернули",
+    "index": 7,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -1.3,
+      -0.05
+    ],
+    "after_db_st": [
+      -0.44,
+      0.03
+    ],
+    "guide_db_st": [
+      -2.21,
+      -0.69
+    ],
+    "duration_ratio_before_after_guide": [
+      0.86,
+      0.97,
+      0.81
+    ],
+    "duration_scale": 1.193,
+    "relative_gain_db": 0.75,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 5,
+    "word": "землю.",
+    "index": 8,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      15.432077183389111,
+      8.989765222986453,
+      0.662965012722429
+    ]
+  },
+  {
+    "block": 5,
+    "word": "Дядя",
+    "index": 9,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      3.699128788110098,
+      -3.16398914032579,
+      0.19264507794239302
+    ]
+  },
+  {
+    "block": 5,
+    "word": "попросил",
+    "index": 10,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -2.522949711050728,
+      -0.7999647819478449,
+      0.0
+    ]
+  },
+  {
+    "block": 5,
+    "word": "прощения.",
+    "index": 11,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -3.44,
+      -4.46
+    ],
+    "after_db_st": [
+      -1.16,
+      -2.78
+    ],
+    "guide_db_st": [
+      -3.92,
+      -0.87
+    ],
+    "duration_ratio_before_after_guide": [
+      1.62,
+      1.74,
+      1.28
+    ],
+    "duration_scale": 1.078,
+    "relative_gain_db": 1.31,
+    "target_hz_change_st": 1.03
+  },
+  {
+    "block": 5,
+    "word": "рассказал",
+    "index": 14,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.5237673537894896,
+      -1.2421215005798893,
+      0.12553088208386762
+    ]
+  },
+  {
+    "block": 5,
+    "word": "Бихари,",
+    "index": 16,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      1.69,
+      1.52
+    ],
+    "after_db_st": [
+      1.76,
+      1.53
+    ],
+    "guide_db_st": [
+      1.33,
+      0.48
+    ],
+    "duration_ratio_before_after_guide": [
+      1.47,
+      1.53,
+      1.12
+    ],
+    "duration_scale": 1.04,
+    "relative_gain_db": 0.13,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 5,
+    "word": "отдал",
+    "index": 18,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "before_db_st": [
+      -1.68,
+      1.61
+    ],
+    "after_db_st": [
+      0.09,
+      1.76
+    ],
+    "guide_db_st": [
+      0.2,
+      0.53
+    ],
+    "duration_ratio_before_after_guide": [
+      0.87,
+      1.11,
+      1.17
+    ],
+    "duration_scale": 1.311,
+    "relative_gain_db": 0.85,
+    "target_hz_change_st": 0.06
+  },
+  {
+    "block": 5,
+    "word": "участок",
+    "index": 19,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.167188974305276,
+      -3.8116315458938335,
+      -0.22239242133645248
+    ]
+  },
+  {
+    "block": 5,
+    "word": "обратно",
+    "index": 20,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      1.6688874163469478,
+      -1.817473676541821,
+      1.377473396640408e-14
+    ]
+  },
+  {
+    "block": 5,
+    "word": "дяде.",
+    "index": 21,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      13.894042268478835,
+      8.965768026936903,
+      0.5145731728297749
+    ]
+  },
+  {
+    "block": 5,
+    "word": "Восемнадцать",
+    "index": 22,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -0.5363276579065985,
+      -0.418281029504568,
+      -0.241008099503811
+    ]
+  },
+  {
+    "block": 5,
+    "word": "попросить",
+    "index": 28,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      -2.621617689384891,
+      -1.3343700789994155,
+      1.8259531071744916e-14
+    ]
+  },
+  {
+    "block": 5,
+    "word": "пробовал?",
+    "index": 29,
+    "targeted": false,
+    "silence_trim_ms": 0,
+    "skipped": "already prominent",
+    "contrast": [
+      2.99384838473733,
+      5.797538835042117,
+      0.4150374992788545
+    ]
+  }
+]

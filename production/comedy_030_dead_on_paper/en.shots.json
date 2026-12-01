@@ -1,0 +1,265 @@
+[
+  {
+    "start": 0.0,
+    "key": "claim",
+    "anchor": "",
+    "block": 0,
+    "end": 2.701375
+  },
+  {
+    "start": 2.701375,
+    "key": "clerk",
+    "anchor": "In fucking person",
+    "block": 0,
+    "end": 3.92
+  },
+  {
+    "start": 3.92,
+    "key": "attachment",
+    "anchor": "He could've",
+    "block": 0,
+    "end": 6.54
+  },
+  {
+    "start": 6.54,
+    "key": "paperclip",
+    "anchor": "Good luck",
+    "block": 0,
+    "end": 8.97
+  },
+  {
+    "start": 8.97,
+    "key": "city",
+    "anchor": "",
+    "block": 1,
+    "end": 10.477333000000002
+  },
+  {
+    "start": 10.477333000000002,
+    "key": "loan",
+    "anchor": "needed paperwork",
+    "block": 1,
+    "end": 12.181583
+  },
+  {
+    "start": 12.181583,
+    "key": "ledger",
+    "anchor": "The land register",
+    "block": 1,
+    "beats": [
+      13.443833000000001
+    ],
+    "fractions": [
+      0.49
+    ],
+    "end": 15.440000000000001
+  },
+  {
+    "start": 15.440000000000001,
+    "key": "uncle",
+    "anchor": "His uncle",
+    "block": 1,
+    "end": 17.015082999999997
+  },
+  {
+    "start": 17.015082999999997,
+    "key": "family",
+    "anchor": "What a thoughtful",
+    "block": 1,
+    "end": 20.107666000000002
+  },
+  {
+    "start": 20.107666000000002,
+    "key": "errands",
+    "anchor": "while the deceased",
+    "block": 1,
+    "end": 22.17
+  },
+  {
+    "start": 22.17,
+    "key": "funeral",
+    "anchor": "",
+    "block": 2,
+    "end": 24.216375000000003
+  },
+  {
+    "start": 24.216375000000003,
+    "key": "flowers",
+    "anchor": "You finally",
+    "block": 2,
+    "end": 27.32
+  },
+  {
+    "start": 27.32,
+    "key": "sign",
+    "anchor": "He signed letters",
+    "block": 2,
+    "end": 28.235791000000003
+  },
+  {
+    "start": 28.235791000000003,
+    "key": "signature",
+    "anchor": "the late Lal",
+    "block": 2,
+    "end": 29.487833000000002
+  },
+  {
+    "start": 29.487833000000002,
+    "key": "postman",
+    "anchor": "Imagine delivering",
+    "block": 2,
+    "end": 31.453916
+  },
+  {
+    "start": 31.453916,
+    "key": "shovel",
+    "anchor": "Does the post",
+    "block": 2,
+    "end": 33.760000000000005
+  },
+  {
+    "start": 33.760000000000005,
+    "key": "wife",
+    "anchor": "",
+    "block": 3,
+    "end": 35.68704100000001
+  },
+  {
+    "start": 35.68704100000001,
+    "key": "choice",
+    "anchor": "Either I'm alive",
+    "block": 3,
+    "beats": [
+      36.59391600000001
+    ],
+    "fractions": [
+      0.52
+    ],
+    "end": 37.735666
+  },
+  {
+    "start": 37.735666,
+    "key": "subscription",
+    "anchor": "Congratulations",
+    "block": 3,
+    "end": 40.53
+  },
+  {
+    "start": 40.53,
+    "key": "candidacy",
+    "anchor": "He even tried",
+    "block": 3,
+    "end": 42.581458000000005
+  },
+  {
+    "start": 42.581458000000005,
+    "key": "manifesto",
+    "anchor": "Other candidates",
+    "block": 3,
+    "end": 44.76491600000001
+  },
+  {
+    "start": 44.76491600000001,
+    "key": "basic",
+    "anchor": "He'd settle",
+    "block": 3,
+    "end": 46.540000000000006
+  },
+  {
+    "start": 46.540000000000006,
+    "key": "discovery",
+    "anchor": "",
+    "block": 4,
+    "end": 48.353708000000005
+  },
+  {
+    "start": 48.353708000000005,
+    "key": "foundation",
+    "anchor": "and started",
+    "block": 4,
+    "end": 50.603916000000005
+  },
+  {
+    "start": 50.603916000000005,
+    "key": "panel",
+    "anchor": "Imagine the",
+    "block": 4,
+    "end": 53.48991600000001
+  },
+  {
+    "start": 53.48991600000001,
+    "key": "arrival",
+    "anchor": "The bastard",
+    "block": 4,
+    "end": 54.81
+  },
+  {
+    "start": 54.81,
+    "key": "roll",
+    "anchor": "First order",
+    "block": 4,
+    "end": 56.19933300000001
+  },
+  {
+    "start": 56.19933300000001,
+    "key": "hands",
+    "anchor": "a show of hands",
+    "block": 4,
+    "end": 58.540000000000006
+  },
+  {
+    "start": 58.540000000000006,
+    "key": "restore",
+    "anchor": "",
+    "block": 5,
+    "beats": [
+      60.120875000000005
+    ],
+    "fractions": [
+      0.49
+    ],
+    "end": 61.540000000000006
+  },
+  {
+    "start": 61.540000000000006,
+    "key": "apology",
+    "anchor": "His uncle asked",
+    "block": 5,
+    "end": 63.24100000000001
+  },
+  {
+    "start": 63.24100000000001,
+    "key": "press",
+    "anchor": "Bihari told",
+    "block": 5,
+    "end": 64.47870800000001
+  },
+  {
+    "start": 64.47870800000001,
+    "key": "envelope",
+    "anchor": "he gave",
+    "block": 5,
+    "end": 65.961583
+  },
+  {
+    "start": 65.961583,
+    "key": "gift",
+    "anchor": "that very uncle",
+    "block": 5,
+    "end": 67.005291
+  },
+  {
+    "start": 67.005291,
+    "key": "years",
+    "anchor": "Eighteen fucking",
+    "block": 5,
+    "end": 68.44666600000001
+  },
+  {
+    "start": 68.44666600000001,
+    "key": "shrug",
+    "anchor": "Uncle did you",
+    "block": 5,
+    "end": 71.11000000000001
+  }
+]
