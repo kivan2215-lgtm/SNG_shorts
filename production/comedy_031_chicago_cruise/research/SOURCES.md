@@ -1,0 +1,32 @@
+# Выпуск 031 · Чикаго, туровый автобус и архитектурная экскурсия
+
+## Событие
+
+8 августа 2004 года около 13:18 автобус, арендованный группой Dave Matthews Band, ехал на восток по мосту Kinzie Street. Одновременно экскурсионное судно Chicago’s Little Lady шло на юг по реке Чикаго. Штат указал в иске, что на борту было **около 109 человек**, а содержимое бака обдало **десятки пассажиров**. Через открытый металлический настил стоки попали и в реку, и на открытую палубу. Страницы 3–4, пункты 9–16 гражданского иска *People of the State of Illinois ex rel. Lisa Madigan v. The Dave Matthews Band, Inc. and Stefan A. Wohl*, суд округа Кук. [Скан издания The Smoking Gun](https://www.thesmokinggun.com/file/dave-matthews-sued-dumping-chicago?page=2) · [Следующая страница](https://www.thesmokinggun.com/file/dave-matthews-sued-dumping-chicago?page=3)
+
+За рулём был Стефан Воль (Stefan Wohl), водитель турового автобуса скрипача Бойда Тинсли. В этот момент Воль находился внутри один. AP и чикагские СМИ приводят **800 фунтов, около 360 кг жидких стоков**. Вес находившейся в баке жидкости и количество, попавшее непосредственно на людей, — разные показатели. После происшествия судно вернулось к причалу, его продезинфицировали. По мартовскому сообщению AP пассажирам предложили возврат. BBC 30 апреля 2005 года прямо сообщает, что деньги за экскурсию вернули полностью. BBC указывает, что пассажирам полностью вернули стоимость экскурсии. Пассажир рассказывает WBEZ, что мотоциклетный шлем у него на коленях собрал жидкость. У причала он промыл шлем из шланга, надел его и уехал домой с супругой на своём Kawasaki. [BBC о полном возврате средств](https://news.bbc.co.uk/2/hi/entertainment/4501755.stm) · [AP / CBS, март 2005](https://www.cbsnews.com/news/dave-matthews-driver-i-dumped/) · [WBEZ / Chicago Sun-Times, интервью с пассажирами, 2024](https://www.wbez.org/history/2024/08/07/dave-matthews-band-incident-bus-chicago-boat-bridge-anniversary)
+
+Идентификации автобуса помогли записи камер соседних зданий. BBC указывает, что запись из фитнес-клуба подтвердила присутствие автобуса на мосту. Наличие видеозаписи непосредственно выпуска жидкости расследование в проверенных материалах не подтверждает. [AP / CBS](https://www.cbsnews.com/news/dave-matthews-driver-i-dumped/) · [BBC, 30 апреля 2005](https://news.bbc.co.uk/2/hi/entertainment/4501755.stm)
+
+9 марта 2005 года Воль признал себя виновным по обвинениям в безрассудном поведении и загрязнении воды. Наказание — 18 месяцев пробации, 150 часов общественных работ и 10 000 долларов в пользу Friends of the Chicago River. 29 апреля 2005 года в рамках отдельного гражданского соглашения со штатом группа согласилась перечислить 200 000 долларов в фонд экологических и других программ. До этого уже были пожертвованы по 50 000 долларов Friends of the Chicago River и Chicago Park District. Соглашение также требовало вести учёт времени и места опорожнения баков. [AP / CBS](https://www.cbsnews.com/news/dave-matthews-driver-i-dumped/) · [BBC](https://news.bbc.co.uk/2/hi/entertainment/4501755.stm) · [CBS Chicago, 2024](https://www.cbsnews.com/chicago/news/dave-matthews-band-bus-septic-tank-tour-boat-chicago-river-bridge-anniversary/)
+
+8 августа **2023 года**, к **19-летию**, табличку на мосту посвятило событию Riot Fest Historical Society. Табличку следует называть инициативой фестиваля. На ней была фраза «No one died that day. But many wish they had». 2024 год был двадцатилетием. Дату или обстоятельства последующего снятия подтвердить не удалось. [Местный репортаж в день открытия](https://www.fox32chicago.com/news/dave-matthews-band-tour-bus-feces-incident-19-years-later-plaque-dedication) · [Сообщение организаторов](https://x.com/RiotFest/status/1688903649131474944) · [Независимое подтверждение хронологии в 2024 году](https://www.stereogum.com/2275247/chicago-marks-20-year-anniversary-of-dave-matthews-band-dumping-800-pounds-of-human-waste-over-a-sightseeing-boat/news/)
+
+## Снимки
+
+Все четыре файла содержат исходные фотографии полного разрешения. Снимки показывают названные реальные объекты и выступление группы в указанные даты. Ни один из них не снимался во время происшествия 2004 года. Дизайн экранной графики таблички, автобуса и камер в выпуске может иллюстрировать факты. Источники не дают оснований представлять такой дизайн как снимок самой таблички или запись следствия.
+
+| JPEG в art | Содержание и автор | Условия |
+|---|---|---|
+| archive_little_lady.jpg | Chicago’s Little Lady, 15 сентября 2017, 4608 × 3456. **Asher Heimermann**. Судно анфас, видны имя и верхняя палуба. | [Оригинал](https://commons.wikimedia.org/wiki/File:Chicago%E2%80%99s_Little_Lady.jpg) · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| archive_kinzie_bridge.jpg | Действующий автомобильный мост Кинзи через северный рукав реки Чикаго, 15 мая 2023, 6240 × 4160. **Antony-22**. | [Оригинал](https://commons.wikimedia.org/wiki/File:North_Branch_Chicago_River_2023b.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| archive_kinzie_grate.jpg | Подлинная решётка проезжей части моста Кинзи над водой, 11 февраля 2020, 2048 × 1536. **LocusXovier**. | [Оригинал](https://commons.wikimedia.org/wiki/File:KinzieBridgeGrate.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| archive_band_melbourne_2005.jpg | Выступление Dave Matthews Band, Palais Theatre, Мельбурн, 21 марта 2005, 1807 × 1233. **DAVID ILIFF**. | [Оригинал](https://commons.wikimedia.org/wiki/File:Dave_Matthews_Band_-_Band_Shot_Melbourne_2005.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+
+При использовании кадрирование, масштабирование, цветовая коррекция или добавление текста должны быть обозначены с указанием автора, файла и условий. Обработанные фотографии CC BY-SA доступны на тех же условиях, что и соответствующие оригиналы. Для публикации используйте ссылку на эту страницу или разместите относящиеся к выбранным снимкам строки непосредственно в описании.
+
+## Проверка повтора
+
+Поиск в дереве и сценариях публиковавшихся выпусков по вариантам «Dave Matthews», «Дэйв Мэттьюс», «Кинзи», «Chicago's Little Lady» и по реестру до №030 не обнаружил другого выпуска об этом событии. Ревизия сверки 9001390abba774b3ec7ac03bcecd20541cb1cc36. Ключ для реестра — dave-matthews-bus-chicago-2004.
+
+[Возврат полной стоимости билета, BBC News, 30 апреля 2005](http://news.bbc.co.uk/2/hi/entertainment/4501755.stm)
