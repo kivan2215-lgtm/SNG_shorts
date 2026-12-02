@@ -1,0 +1,20 @@
+{
+  "seconds": 86.033333,
+  "frames": 2581,
+  "bytes": 13625184,
+  "sha256": "05898faa72fda956057606f7d3ab04ca7aa86556314a8257dd8ee4c887dff5ce",
+  "shots": 34,
+  "captions": 65,
+  "model_mean_pixel_differences": {
+    "bridge_model": [
+      16.16,
+      16.29
+    ],
+    "camera_model": [
+      10.08,
+      12.21
+    ]
+  },
+  "black_or_extended_silence": [],
+  "stream_verification": "RU 86.03 s · 2581 frames · 65 subtitles · 34 shots · -15.99 LUFS, -1.50 dBTP · full MP4 decode OK"
+}
