@@ -19,9 +19,9 @@ def bg(k):
 def draw(k,t,ru):
  if k=='may':
   im=Image.new('RGB',(W,H),ink)
-  pic=ImageOps.contain(Image.open('art/may.jpg'),(635,885))
+  pic=ImageOps.contain(Image.open('art/may.jpg'),(635,755))
   im.paste(pic,((W-pic.width)//2,32))
-  d=ImageDraw.Draw(im);txt(d,45,953,'Мэй Пирсторфф • Айдахо',38,paper,True);return im
+  d=ImageDraw.Draw(im);txt(d,45,847,'Мэй Пирсторфф • Айдахо',38,paper,True);return im
  if k not in DYNAMIC:return still(k)
  im=bg(k).copy();d=ImageDraw.Draw(im);p=max(0,min(1,t*1.55));p=p*p*(3-2*p)
  y=580;d.rounded_rectangle((27,y,693,985),radius=12,fill=paper,outline=red,width=4)
@@ -52,4 +52,7 @@ def draw(k,t,ru):
   txt(d,53,727,'Содержимое',34);txt(d,352,727,'Младенец',43,red,True)
   txt(d,53,829,'Повреждение груза?',43,ink,True)
   if t>.35:txt(d,53,918,'Проверить упаковку',39,red)
- return im
+ # Leave the subtitle band free on small phone screens.
+ plate=bg(k).copy()
+ plate.paste(im.crop((25,578,696,988)),(25,435))
+ return plate
